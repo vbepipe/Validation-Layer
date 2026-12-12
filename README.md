@@ -83,7 +83,7 @@ Each case study's main files, and the LinkedIn article that discusses it.
 ## Rerunning the tests
  
 All harnesses run code written by AI models. Use a throwaway Linux container with no network access.
- 
+
 **Meridian-12.** Unzip `judge_kit_v2.zip` and read its `README.md` for the toolchains it needs, including PostgreSQL 16, GnuCOBOL and the .NET SDK. Then:
  
     python3 grade.py --reference      # self-test: every task should score 90/90
@@ -95,5 +95,5 @@ Run the grader three times and take the median. `Meridian-12-evidence-v2.zip` ho
  
     python3 -I harness.py <folder-with-ingest.py> <label>
  
-**Go gateway.** Extract `coding-tests/coding-test-001/AUTOMATED TESTING/gateway_eval_bundle.tar.gz`. `MANIFEST.txt` lists the Go version, the build command and the SHA-256 hash of each submission; `results/` holds the raw output. [Add the exact command that runs `harness/harness.py`.]
+**Go gateway.** Extract `coding-tests/coding-test-001/AUTOMATED TESTING/gateway_eval_bundle.tar.gz`. `MANIFEST.txt` lists the Go version, the build command and the SHA-256 hash of each submission; `results/` holds the raw output.
  
