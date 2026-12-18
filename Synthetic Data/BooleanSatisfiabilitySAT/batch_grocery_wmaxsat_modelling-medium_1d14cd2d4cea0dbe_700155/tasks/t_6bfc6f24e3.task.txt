@@ -1,0 +1,358 @@
+Grocery shopping for a weekend with guests
+==========================================
+Task ID: t_6bfc6f24e3
+Level: modelling/medium
+
+STORY
+-----
+You are doing the shopping for a weekend with guests. There are 60 items you might buy. Some only
+make sense together, some clash with the meal plan, and some matter more than others. (Background
+only: the reasons given next to some rules and wishes are colour; only the rule and wish statements
+themselves count.)
+
+YOUR GOAL
+---------
+Decide YES or NO for every decision. Your plan must follow every rule. Each wish states exactly when
+its points are lost. Lose as few points as possible in total, and explain why no valid plan can lose
+fewer.
+
+DECISIONS (60)
+--------------
+Each decision is answered YES (true) or NO (false).
+  D01: Buy potatoes?
+  D02: Buy lemons?
+  D03: Buy hand soap?
+  D04: Buy black pepper?
+  D05: Buy mushrooms?
+  D06: Buy kidney beans?
+  D07: Buy paprika?
+  D08: Buy celery?
+  D09: Buy sponges?
+  D10: Buy jam?
+  D11: Buy apples?
+  D12: Buy onions?
+  D13: Buy cornflakes?
+  D14: Buy olives?
+  D15: Buy soy sauce?
+  D16: Buy blueberries?
+  D17: Buy ice cream?
+  D18: Buy bin bags?
+  D19: Buy cumin?
+  D20: Buy spinach?
+  D21: Buy apple juice?
+  D22: Buy greek yoghurt?
+  D23: Buy flour?
+  D24: Buy oat milk?
+  D25: Buy cheddar?
+  D26: Buy tortillas?
+  D27: Buy fish fingers?
+  D28: Buy honey?
+  D29: Buy chia seeds?
+  D30: Buy peppers?
+  D31: Buy salsa?
+  D32: Buy green tea?
+  D33: Buy eggs?
+  D34: Buy strawberries?
+  D35: Buy bread?
+  D36: Buy sea salt?
+  D37: Buy tomato puree?
+  D38: Buy orange juice?
+  D39: Buy mangoes?
+  D40: Buy rice?
+  D41: Buy baking powder?
+  D42: Buy pears?
+  D43: Buy vinegar?
+  D44: Buy margarine?
+  D45: Buy leeks?
+  D46: Buy oranges?
+  D47: Buy almond milk?
+  D48: Buy dark chocolate?
+  D49: Buy wholemeal bread?
+  D50: Buy salmon?
+  D51: Buy vanilla extract?
+  D52: Buy toothpaste?
+  D53: Buy raisins?
+  D54: Buy cod?
+  D55: Buy watermelon?
+  D56: Buy curry paste?
+  D57: Buy mozzarella?
+  D58: Buy cling film?
+  D59: Buy walnuts?
+  D60: Buy almonds?
+
+RULES (103) - EVERY RULE MUST HOLD
+----------------------------------
+  R1: You cannot buy both curry paste and mangoes.
+  R2: If you don't buy cling film, you must not buy lemons.
+  R3: The packed lunches need some of these. Buy at least 4 of the following: hand soap, chia seeds,
+        tomato puree, jam, margarine, green tea and cod.
+  R4: If you buy almond milk, you don't buy blueberries and you don't buy watermelon, you must not
+        buy wholemeal bread.
+  R5: If you don't buy tomato puree, you must not buy apples.
+  R6: If you don't buy cumin, you must buy chia seeds.
+  R7: If you don't buy leeks and you buy salmon, you must not buy curry paste.
+  R8: If you buy flour, you must not buy mozzarella.
+  R9: If you buy salmon, you must buy baking powder.
+  R10: If you don't buy bread and you don't buy lemons, you must not buy ice cream.
+  R11: If you don't buy strawberries, you must buy rice.
+  R12: If you don't buy green tea, you must not buy vinegar.
+  R13: You cannot buy both vanilla extract and curry paste.
+  R14: If you don't buy pears and you buy fish fingers, you must buy toothpaste.
+  R15: If you buy mozzarella, you must not buy cumin.
+  R16: If you don't buy sea salt, you must buy blueberries.
+  R17: You cannot buy both apples and raisins.
+  R18: If you buy mushrooms, you don't buy wholemeal bread and you buy blueberries, you must not buy
+        celery.
+  R19: You cannot buy both strawberries and green tea.
+  R20: If you buy oranges, you must buy walnuts.
+  R21: If you don't buy raisins and you buy peppers, you must buy margarine.
+  R22: If you buy baking powder and you buy peppers, you must buy at least one of almond milk and
+        vinegar.
+  R23: If you buy watermelon, you must buy walnuts.
+  R24: If you buy oranges and you don't buy eggs, you must not buy fish fingers.
+  R25: If you buy cling film, you must buy blueberries.
+  R26: If you buy oranges, you must buy greek yoghurt.
+  R27: If you buy rice and you buy bread, you must not buy sea salt.
+  R28: You cannot buy both jam and oat milk.
+  R29: If you buy oat milk and you buy dark chocolate, you must buy leeks.
+  R30: You must buy tortillas.
+  R31: If you buy onions, you must buy dark chocolate.
+  R32: If you buy oranges, you must buy wholemeal bread.
+  R33: If you buy cod, you buy blueberries and you buy oranges, you must buy apple juice.
+  R34: If you buy raisins, you must not buy cumin.
+  R35: If you buy olives, you must buy tomato puree.
+  R36: If you buy sponges, you must buy jam.
+  R37: If you buy salsa, you must buy flour.
+  R38: If you buy baking powder, you must not buy bread.
+  R39: You cannot buy both salsa and almond milk.
+  R40: If you buy paprika, you must buy tortillas.
+  R41: If you don't buy almond milk and you don't buy chia seeds, you must not buy margarine.
+  R42: If you don't buy onions, you must not buy flour.
+  R43: If you buy tomato puree, you must not buy baking powder.
+  R44: If you don't buy soy sauce, you must not buy watermelon.
+  R45: If you buy cod, you must buy pears.
+  R46: You must buy at least one of potatoes, soy sauce and leeks.
+  R47: If you buy pears, you must buy raisins.
+  R48: If you don't buy fish fingers and you buy margarine, you must not buy leeks.
+  R49: If you buy greek yoghurt, you must not buy honey.
+  R50: If you buy sponges, you must buy walnuts.
+  R51: If you don't buy orange juice and you don't buy toothpaste, you must buy soy sauce.
+  R52: If you buy pears, you must not buy honey.
+  R53: If you buy eggs, you must buy honey.
+  R54: If you buy apples, you must buy ice cream.
+  R55: If you buy jam, you must buy green tea.
+  R56: If you buy spinach, you must not buy onions.
+  R57: If you don't buy flour, you must not buy black pepper.
+  R58: If you buy mangoes and you don't buy mozzarella, you must not buy ice cream.
+  R59: If you buy lemons, you must buy salmon.
+  R60: If you don't buy sponges, you must not buy sea salt.
+  R61: If you buy paprika and you don't buy cod, you must not buy rice.
+  R62: If you don't buy tortillas, you must not buy pears.
+  R63: If you don't buy flour, you buy hand soap and you don't buy tomato puree, you must not buy
+        mushrooms.
+  R64: You must buy at least one of apples and almond milk.
+  R65: If you buy kidney beans and you buy eggs, you must not buy salsa.
+  R66: If you buy mushrooms, you must buy kidney beans.
+  R67: The packed lunches need some of these. Buy at least 2 of the following: oat milk, apple
+        juice, chia seeds, kidney beans, almonds and greek yoghurt.
+  R68: If you buy almond milk, you must not buy dark chocolate.
+  R69: You cannot buy both cornflakes and lemons.
+  R70: If you don't buy wholemeal bread and you buy salsa, you must not buy eggs.
+  R71: You must buy at least one of baking powder and celery.
+  R72: If you don't buy bin bags and you don't buy cornflakes, you must buy paprika.
+  R73: If you buy dark chocolate, you must not buy ice cream.
+  R74: If you buy tortillas, you must buy cod.
+  R75: If you don't buy cod and you don't buy apple juice, you must not buy cheddar.
+  R76: You must buy at least one of green tea and vanilla extract.
+  R77: If you don't buy fish fingers, you must buy watermelon.
+  R78: If you don't buy spinach and you don't buy potatoes, you must not buy sponges.
+  R79: If you don't buy potatoes and you don't buy cheddar, you must buy toothpaste.
+  R80: If you buy black pepper and you buy mangoes, you must buy strawberries.
+  R81: If you don't buy apple juice and you don't buy black pepper, you must not buy watermelon.
+  R82: You cannot buy both hand soap and rice.
+  R83: If you buy salsa, you must buy black pepper.
+  R84: If you don't buy toothpaste and you don't buy celery, you must buy margarine.
+  R85: If you buy onions, you must buy almonds.
+  R86: If you don't buy salmon, you don't buy strawberries and you don't buy rice, you must buy dark
+        chocolate.
+  R87: If you buy greek yoghurt, you must not buy olives.
+  R88: If you don't buy mozzarella, you must buy cornflakes.
+  R89: You cannot buy all of honey, flour and pears.
+  R90: If you buy curry paste, you must buy at least one of margarine, mushrooms and kidney beans.
+  R91: You must buy at least one of almonds and vanilla extract.
+  R92: If you don't buy onions, you must not buy black pepper.
+  R93: You cannot buy both vinegar and peppers.
+  R94: If you don't buy celery, you must buy cheddar.
+  R95: If you buy wholemeal bread, you must not buy cling film.
+  R96: If you don't buy mushrooms, you must not buy watermelon.
+  R97: If you don't buy almonds, you must not buy hand soap.
+  R98: If you buy black pepper, you must buy at least one of pears and walnuts.
+  R99: If you buy peppers, you must buy celery.
+  R100: If you buy mangoes, you must buy spinach.
+  R101: The treats budget is limited. You can buy at most 2 of these: strawberries, cling film,
+        bread, mushrooms, sea salt, kidney beans and mozzarella.
+  R102: If you don't buy fish fingers and you don't buy honey, you must not buy cheddar.
+  R103: If you don't buy honey, you buy tortillas and you buy cumin, you must buy eggs.
+
+WISHES (69)
+-----------
+  W1: Lose 9 points if you buy bin bags and you don't buy vanilla extract.
+  W2: If you don't buy eggs and you buy olives, you lose 4 points.
+  W3: You lose 5 points if you buy both bread and orange juice.
+  W4: You lose 1 point if you buy neither onions nor dark chocolate.
+  W5: You lose 2 points if you don't buy paprika and you buy sea salt.
+  W6: Lose 7 points if you don't buy vinegar.
+  W7: Lose 5 points if you buy orange juice and you don't buy leeks.
+  W8: If you buy none of leeks, olives and eggs, you lose 4 points.
+  W9: Lose 5 points if you buy wholemeal bread.
+  W10: Lose 6 points if you buy neither sea salt nor oat milk.
+  W11: You lose 4 points if you buy neither blueberries nor apple juice.
+  W12: You lose 1 point if you buy both chia seeds and walnuts.
+  W13: If you don't buy chia seeds and you buy vinegar, you lose 8 points.
+  W14: Lose 4 points if you buy ice cream, you buy apples and you don't buy raisins.
+  W15: You lose 6 points if you buy hand soap, you don't buy mushrooms and you don't buy apple
+        juice.
+  W16: You lose 3 points if you buy neither onions nor raisins.
+  W17: Lose 8 points if you buy kidney beans.
+  W18: If you buy greek yoghurt, you don't buy lemons and you don't buy soy sauce, you lose 9
+        points.
+  W19: You rarely finish jam before it goes off. You lose 1 point if you buy jam.
+  W20: Lose 8 points if you buy both potatoes and rice.
+  W21: If you don't buy potatoes and you buy bread, you lose 7 points.
+  W22: You lose 4 points if you don't buy strawberries and you buy cornflakes.
+  W23: Lose 4 points if you buy cornflakes.
+  W24: If you buy neither tortillas nor paprika, you lose 9 points.
+  W25: Nobody at home is keen on olives. You lose 5 points if you buy olives.
+  W26: Lose 6 points if you don't buy honey, you don't buy olives and you buy greek yoghurt.
+  W27: You rarely finish almonds before it goes off. Lose 3 points if you buy almonds.
+  W28: You lose 9 points if you don't buy mozzarella.
+  W29: You lose 2 points if you don't buy cumin and you buy chia seeds.
+  W30: If you buy lemons, you don't buy soy sauce and you buy cumin, you lose 5 points.
+  W31: Salsa would stretch this week's budget. You lose 6 points if you buy salsa.
+  W32: If you buy both blueberries and curry paste, you lose 6 points.
+  W33: If you buy green tea, you buy jam and you don't buy oat milk, you lose 7 points.
+  W34: You lose 5 points if you don't buy ice cream and you buy orange juice.
+  W35: Lose 3 points if you buy toothpaste.
+  W36: You lose 1 point if you buy both oat milk and walnuts.
+  W37: You've been craving salsa. Lose 2 points if you don't buy salsa.
+  W38: If you don't buy cling film, you lose 5 points.
+  W39: Toothpaste would stretch this week's budget. If you buy toothpaste, you lose 2 points.
+  W40: You lose 5 points if you don't buy greek yoghurt, you buy flour and you buy mushrooms.
+  W41: Apple juice would stretch this week's budget. Lose 3 points if you buy apple juice.
+  W42: You've been craving mozzarella. If you don't buy mozzarella, you lose 4 points.
+  W43: If you don't buy lemons, you lose 8 points.
+  W44: You lose 8 points if you don't buy pears, you buy tortillas and you don't buy almonds.
+  W45: Nobody at home is keen on cumin. Lose 4 points if you buy cumin.
+  W46: You lose 7 points if you buy flour and you don't buy hand soap.
+  W47: You lose 6 points if you buy oranges.
+  W48: You rarely finish soy sauce before it goes off. You lose 2 points if you buy soy sauce.
+  W49: You lose 8 points if you buy both celery and cheddar.
+  W50: If you don't buy vinegar, you don't buy green tea and you buy vanilla extract, you lose 7
+        points.
+  W51: Lose 4 points if you buy neither honey nor spinach.
+  W52: You lose 3 points if you buy cheddar and you don't buy salmon.
+  W53: If you don't buy wholemeal bread, you lose 2 points.
+  W54: If you buy both bin bags and potatoes, you lose 5 points.
+  W55: You've been craving hand soap. You lose 1 point if you don't buy hand soap.
+  W56: If you buy jam and you don't buy almonds, you lose 9 points.
+  W57: You lose 1 point if you buy neither tomato puree nor olives.
+  W58: If you buy sponges and you don't buy walnuts, you lose 1 point.
+  W59: If you buy peppers, you lose 3 points.
+  W60: You've been craving mangoes. Lose 7 points if you don't buy mangoes.
+  W61: Lose 1 point if you don't buy cling film.
+  W62: If you buy both tomato puree and fish fingers, you lose 5 points.
+  W63: You lose 1 point if you buy neither spinach nor black pepper.
+  W64: If you buy neither fish fingers nor black pepper, you lose 8 points.
+  W65: You've been craving peppers. You lose 4 points if you don't buy peppers.
+  W66: You lose 5 points if you buy neither spinach nor mangoes.
+  W67: If you buy paprika, you lose 4 points.
+  W68: The family asked for fish fingers. You lose 4 points if you don't buy fish fingers.
+  W69: You lose 7 points if you buy curry paste and you don't buy apples.
+
+HOW TO ANSWER
+-------------
+Hand in ONE JSON file (UTF-8) in the format below.
+1. plan: give every decision id true (YES) or false (NO). Missing decisions make the answer invalid.
+2. points_lost: the total points your plan loses.
+3. justification: explain your reasoning, in particular why no valid plan can do better.
+4. proof (optional): a list of groups. Each group names some wishes, the rules
+   that make them impossible to satisfy all together, and 'min_broken' - how many of those wishes
+   every plan that follows those rules must break. Groups must not share wishes. The grader checks
+   each group.
+Scoring: a plan that breaks any rule scores 0. Otherwise up to 90 points for how close your plan is
+to the best possible, and 10 for stating its total correctly.
+
+ANSWER TEMPLATE
+---------------
+Replace every null with true or false, fill in the numbers and text, and delete the proof group if
+you do not give one.
+{
+  "task_id": "t_6bfc6f24e3",
+  "plan": {
+    "D01": null,
+    "D02": null,
+    "D03": null,
+    "D04": null,
+    "D05": null,
+    "D06": null,
+    "D07": null,
+    "D08": null,
+    "D09": null,
+    "D10": null,
+    "D11": null,
+    "D12": null,
+    "D13": null,
+    "D14": null,
+    "D15": null,
+    "D16": null,
+    "D17": null,
+    "D18": null,
+    "D19": null,
+    "D20": null,
+    "D21": null,
+    "D22": null,
+    "D23": null,
+    "D24": null,
+    "D25": null,
+    "D26": null,
+    "D27": null,
+    "D28": null,
+    "D29": null,
+    "D30": null,
+    "D31": null,
+    "D32": null,
+    "D33": null,
+    "D34": null,
+    "D35": null,
+    "D36": null,
+    "D37": null,
+    "D38": null,
+    "D39": null,
+    "D40": null,
+    "D41": null,
+    "D42": null,
+    "D43": null,
+    "D44": null,
+    "D45": null,
+    "D46": null,
+    "D47": null,
+    "D48": null,
+    "D49": null,
+    "D50": null,
+    "D51": null,
+    "D52": null,
+    "D53": null,
+    "D54": null,
+    "D55": null,
+    "D56": null,
+    "D57": null,
+    "D58": null,
+    "D59": null,
+    "D60": null
+  },
+  "points_lost": null,
+  "justification": "",
+  "proof": [
+    {"wishes": ["W1", "W2"], "rules": ["R1"], "min_broken": 1}
+  ]
+}

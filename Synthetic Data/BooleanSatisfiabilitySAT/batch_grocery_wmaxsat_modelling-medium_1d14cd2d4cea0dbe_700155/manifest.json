@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "generator": {
+    "name": "maxsat-tasks",
+    "version": "0.2.1"
+  },
+  "batch_seed": "1d14cd2d4cea0dbe",
+  "key_fingerprint": "30cf7ee19ae5",
+  "created_with": {
+    "python": "3.11.9",
+    "system": "Windows"
+  },
+  "seconds": 0.059,
+  "settings": {
+    "general": {
+      "theme": "grocery",
+      "level": "modelling",
+      "difficulty": "medium",
+      "count": 1,
+      "batch_seed": "",
+      "presentation": "story",
+      "output_dir": "output",
+      "write_wcnf": false,
+      "goal_wording": "minimise"
+    },
+    "real_rules": {
+      "problem_type": "weighted_maxsat",
+      "weight_style": "graded",
+      "level_points": [
+        1,
+        3,
+        9
+      ],
+      "decisions": 60,
+      "conflict_groups": 7,
+      "group_mix": {
+        "clash": 2,
+        "chain": 3,
+        "capacity": 2,
+        "coverage": 1
+      },
+      "chain_length_min": 2,
+      "chain_length_max": 5,
+      "capacity_size_min": 4,
+      "capacity_size_max": 7,
+      "capacity_broken_max": 3,
+      "coverage_size_min": 3,
+      "coverage_size_max": 4,
+      "background_rules_pct": 100,
+      "background_wishes_pct": 60,
+      "background_capacity_pct": 4,
+      "forced_decisions_pct": 3,
+      "points_min": 1,
+      "points_max": 9,
+      "avoid_ties": true
+    },
+    "distractions": {
+      "traps": 2,
+      "trap_lures_min": 2,
+      "trap_lures_max": 3,
+      "decoys": 3,
+      "redundant_rules": 2,
+      "wording_variety": true,
+      "flavour_text": true
+    },
+    "filters": {
+      "reject_greedy_optimal": true,
+      "reject_majority_optimal": true,
+      "max_attempts": 40
+    },
+    "grading": {
+      "quality_points": 90,
+      "claim_points": 10,
+      "proof_points": 0,
+      "tolerance_pct": 20,
+      "maxsat_tolerance_pct": 50,
+      "proof_check_seconds": 10
+    },
+    "calibration": {
+      "speed_margin": 5,
+      "target_seconds": 600,
+      "timeout_seconds": 1800,
+      "memory_limit_mb": 5000,
+      "runs": 12,
+      "solvers": [
+        "rc2",
+        "cpsat"
+      ],
+      "cpsat_workers": 0
+    }
+  },
+  "share_with_candidates": "tasks/ only - never share keys/ or this manifest",
+  "tasks": [
+    {
+      "task_id": "t_6bfc6f24e3",
+      "task_file": "output/batch_grocery_wmaxsat_modelling-medium_1d14cd2d4cea0dbe_700155/tasks/t_6bfc6f24e3.task.json",
+      "task_text_file": "output/batch_grocery_wmaxsat_modelling-medium_1d14cd2d4cea0dbe_700155/tasks/t_6bfc6f24e3.task.txt",
+      "key_file": "output/batch_grocery_wmaxsat_modelling-medium_1d14cd2d4cea0dbe_700155/keys/t_6bfc6f24e3.key.json",
+      "task_sha256": "f00c60422aa21b2849589c469223be564948f12ae40d186627b1d41472f34cbd",
+      "key_sha256": "38ebc44a4291be98edf805ddffed260034f299e20200a4e35a97d7d3146cc184",
+      "optimum": 13
+    }
+  ]
+}

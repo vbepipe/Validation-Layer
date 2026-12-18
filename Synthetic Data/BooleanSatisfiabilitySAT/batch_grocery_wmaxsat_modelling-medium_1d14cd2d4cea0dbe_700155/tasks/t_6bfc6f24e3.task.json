@@ -1,0 +1,1115 @@
+{
+  "schema_version": "1.0",
+  "task_id": "t_6bfc6f24e3",
+  "theme": "grocery",
+  "level": "modelling",
+  "difficulty": "medium",
+  "presentation": "story",
+  "problem_type": "weighted_maxsat",
+  "weight_style": "graded",
+  "goal_wording": "minimise",
+  "title": "Grocery shopping for a weekend with guests",
+  "story": "You are doing the shopping for a weekend with guests. There are 60 items you might buy. Some only make sense together, some clash with the meal plan, and some matter more than others. (Background only: the reasons given next to some rules and wishes are colour; only the rule and wish statements themselves count.)",
+  "objective": "Decide YES or NO for every decision. Your plan must follow every rule. Each wish states exactly when its points are lost. Lose as few points as possible in total, and explain why no valid plan can lose fewer.",
+  "total_points": 328,
+  "decisions": [
+    {
+      "id": "D01",
+      "name": "potatoes",
+      "question": "Buy potatoes?"
+    },
+    {
+      "id": "D02",
+      "name": "lemons",
+      "question": "Buy lemons?"
+    },
+    {
+      "id": "D03",
+      "name": "hand soap",
+      "question": "Buy hand soap?"
+    },
+    {
+      "id": "D04",
+      "name": "black pepper",
+      "question": "Buy black pepper?"
+    },
+    {
+      "id": "D05",
+      "name": "mushrooms",
+      "question": "Buy mushrooms?"
+    },
+    {
+      "id": "D06",
+      "name": "kidney beans",
+      "question": "Buy kidney beans?"
+    },
+    {
+      "id": "D07",
+      "name": "paprika",
+      "question": "Buy paprika?"
+    },
+    {
+      "id": "D08",
+      "name": "celery",
+      "question": "Buy celery?"
+    },
+    {
+      "id": "D09",
+      "name": "sponges",
+      "question": "Buy sponges?"
+    },
+    {
+      "id": "D10",
+      "name": "jam",
+      "question": "Buy jam?"
+    },
+    {
+      "id": "D11",
+      "name": "apples",
+      "question": "Buy apples?"
+    },
+    {
+      "id": "D12",
+      "name": "onions",
+      "question": "Buy onions?"
+    },
+    {
+      "id": "D13",
+      "name": "cornflakes",
+      "question": "Buy cornflakes?"
+    },
+    {
+      "id": "D14",
+      "name": "olives",
+      "question": "Buy olives?"
+    },
+    {
+      "id": "D15",
+      "name": "soy sauce",
+      "question": "Buy soy sauce?"
+    },
+    {
+      "id": "D16",
+      "name": "blueberries",
+      "question": "Buy blueberries?"
+    },
+    {
+      "id": "D17",
+      "name": "ice cream",
+      "question": "Buy ice cream?"
+    },
+    {
+      "id": "D18",
+      "name": "bin bags",
+      "question": "Buy bin bags?"
+    },
+    {
+      "id": "D19",
+      "name": "cumin",
+      "question": "Buy cumin?"
+    },
+    {
+      "id": "D20",
+      "name": "spinach",
+      "question": "Buy spinach?"
+    },
+    {
+      "id": "D21",
+      "name": "apple juice",
+      "question": "Buy apple juice?"
+    },
+    {
+      "id": "D22",
+      "name": "greek yoghurt",
+      "question": "Buy greek yoghurt?"
+    },
+    {
+      "id": "D23",
+      "name": "flour",
+      "question": "Buy flour?"
+    },
+    {
+      "id": "D24",
+      "name": "oat milk",
+      "question": "Buy oat milk?"
+    },
+    {
+      "id": "D25",
+      "name": "cheddar",
+      "question": "Buy cheddar?"
+    },
+    {
+      "id": "D26",
+      "name": "tortillas",
+      "question": "Buy tortillas?"
+    },
+    {
+      "id": "D27",
+      "name": "fish fingers",
+      "question": "Buy fish fingers?"
+    },
+    {
+      "id": "D28",
+      "name": "honey",
+      "question": "Buy honey?"
+    },
+    {
+      "id": "D29",
+      "name": "chia seeds",
+      "question": "Buy chia seeds?"
+    },
+    {
+      "id": "D30",
+      "name": "peppers",
+      "question": "Buy peppers?"
+    },
+    {
+      "id": "D31",
+      "name": "salsa",
+      "question": "Buy salsa?"
+    },
+    {
+      "id": "D32",
+      "name": "green tea",
+      "question": "Buy green tea?"
+    },
+    {
+      "id": "D33",
+      "name": "eggs",
+      "question": "Buy eggs?"
+    },
+    {
+      "id": "D34",
+      "name": "strawberries",
+      "question": "Buy strawberries?"
+    },
+    {
+      "id": "D35",
+      "name": "bread",
+      "question": "Buy bread?"
+    },
+    {
+      "id": "D36",
+      "name": "sea salt",
+      "question": "Buy sea salt?"
+    },
+    {
+      "id": "D37",
+      "name": "tomato puree",
+      "question": "Buy tomato puree?"
+    },
+    {
+      "id": "D38",
+      "name": "orange juice",
+      "question": "Buy orange juice?"
+    },
+    {
+      "id": "D39",
+      "name": "mangoes",
+      "question": "Buy mangoes?"
+    },
+    {
+      "id": "D40",
+      "name": "rice",
+      "question": "Buy rice?"
+    },
+    {
+      "id": "D41",
+      "name": "baking powder",
+      "question": "Buy baking powder?"
+    },
+    {
+      "id": "D42",
+      "name": "pears",
+      "question": "Buy pears?"
+    },
+    {
+      "id": "D43",
+      "name": "vinegar",
+      "question": "Buy vinegar?"
+    },
+    {
+      "id": "D44",
+      "name": "margarine",
+      "question": "Buy margarine?"
+    },
+    {
+      "id": "D45",
+      "name": "leeks",
+      "question": "Buy leeks?"
+    },
+    {
+      "id": "D46",
+      "name": "oranges",
+      "question": "Buy oranges?"
+    },
+    {
+      "id": "D47",
+      "name": "almond milk",
+      "question": "Buy almond milk?"
+    },
+    {
+      "id": "D48",
+      "name": "dark chocolate",
+      "question": "Buy dark chocolate?"
+    },
+    {
+      "id": "D49",
+      "name": "wholemeal bread",
+      "question": "Buy wholemeal bread?"
+    },
+    {
+      "id": "D50",
+      "name": "salmon",
+      "question": "Buy salmon?"
+    },
+    {
+      "id": "D51",
+      "name": "vanilla extract",
+      "question": "Buy vanilla extract?"
+    },
+    {
+      "id": "D52",
+      "name": "toothpaste",
+      "question": "Buy toothpaste?"
+    },
+    {
+      "id": "D53",
+      "name": "raisins",
+      "question": "Buy raisins?"
+    },
+    {
+      "id": "D54",
+      "name": "cod",
+      "question": "Buy cod?"
+    },
+    {
+      "id": "D55",
+      "name": "watermelon",
+      "question": "Buy watermelon?"
+    },
+    {
+      "id": "D56",
+      "name": "curry paste",
+      "question": "Buy curry paste?"
+    },
+    {
+      "id": "D57",
+      "name": "mozzarella",
+      "question": "Buy mozzarella?"
+    },
+    {
+      "id": "D58",
+      "name": "cling film",
+      "question": "Buy cling film?"
+    },
+    {
+      "id": "D59",
+      "name": "walnuts",
+      "question": "Buy walnuts?"
+    },
+    {
+      "id": "D60",
+      "name": "almonds",
+      "question": "Buy almonds?"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "text": "You cannot buy both curry paste and mangoes."
+    },
+    {
+      "id": "R2",
+      "text": "If you don't buy cling film, you must not buy lemons."
+    },
+    {
+      "id": "R3",
+      "text": "The packed lunches need some of these. Buy at least 4 of the following: hand soap, chia seeds, tomato puree, jam, margarine, green tea and cod."
+    },
+    {
+      "id": "R4",
+      "text": "If you buy almond milk, you don't buy blueberries and you don't buy watermelon, you must not buy wholemeal bread."
+    },
+    {
+      "id": "R5",
+      "text": "If you don't buy tomato puree, you must not buy apples."
+    },
+    {
+      "id": "R6",
+      "text": "If you don't buy cumin, you must buy chia seeds."
+    },
+    {
+      "id": "R7",
+      "text": "If you don't buy leeks and you buy salmon, you must not buy curry paste."
+    },
+    {
+      "id": "R8",
+      "text": "If you buy flour, you must not buy mozzarella."
+    },
+    {
+      "id": "R9",
+      "text": "If you buy salmon, you must buy baking powder."
+    },
+    {
+      "id": "R10",
+      "text": "If you don't buy bread and you don't buy lemons, you must not buy ice cream."
+    },
+    {
+      "id": "R11",
+      "text": "If you don't buy strawberries, you must buy rice."
+    },
+    {
+      "id": "R12",
+      "text": "If you don't buy green tea, you must not buy vinegar."
+    },
+    {
+      "id": "R13",
+      "text": "You cannot buy both vanilla extract and curry paste."
+    },
+    {
+      "id": "R14",
+      "text": "If you don't buy pears and you buy fish fingers, you must buy toothpaste."
+    },
+    {
+      "id": "R15",
+      "text": "If you buy mozzarella, you must not buy cumin."
+    },
+    {
+      "id": "R16",
+      "text": "If you don't buy sea salt, you must buy blueberries."
+    },
+    {
+      "id": "R17",
+      "text": "You cannot buy both apples and raisins."
+    },
+    {
+      "id": "R18",
+      "text": "If you buy mushrooms, you don't buy wholemeal bread and you buy blueberries, you must not buy celery."
+    },
+    {
+      "id": "R19",
+      "text": "You cannot buy both strawberries and green tea."
+    },
+    {
+      "id": "R20",
+      "text": "If you buy oranges, you must buy walnuts."
+    },
+    {
+      "id": "R21",
+      "text": "If you don't buy raisins and you buy peppers, you must buy margarine."
+    },
+    {
+      "id": "R22",
+      "text": "If you buy baking powder and you buy peppers, you must buy at least one of almond milk and vinegar."
+    },
+    {
+      "id": "R23",
+      "text": "If you buy watermelon, you must buy walnuts."
+    },
+    {
+      "id": "R24",
+      "text": "If you buy oranges and you don't buy eggs, you must not buy fish fingers."
+    },
+    {
+      "id": "R25",
+      "text": "If you buy cling film, you must buy blueberries."
+    },
+    {
+      "id": "R26",
+      "text": "If you buy oranges, you must buy greek yoghurt."
+    },
+    {
+      "id": "R27",
+      "text": "If you buy rice and you buy bread, you must not buy sea salt."
+    },
+    {
+      "id": "R28",
+      "text": "You cannot buy both jam and oat milk."
+    },
+    {
+      "id": "R29",
+      "text": "If you buy oat milk and you buy dark chocolate, you must buy leeks."
+    },
+    {
+      "id": "R30",
+      "text": "You must buy tortillas."
+    },
+    {
+      "id": "R31",
+      "text": "If you buy onions, you must buy dark chocolate."
+    },
+    {
+      "id": "R32",
+      "text": "If you buy oranges, you must buy wholemeal bread."
+    },
+    {
+      "id": "R33",
+      "text": "If you buy cod, you buy blueberries and you buy oranges, you must buy apple juice."
+    },
+    {
+      "id": "R34",
+      "text": "If you buy raisins, you must not buy cumin."
+    },
+    {
+      "id": "R35",
+      "text": "If you buy olives, you must buy tomato puree."
+    },
+    {
+      "id": "R36",
+      "text": "If you buy sponges, you must buy jam."
+    },
+    {
+      "id": "R37",
+      "text": "If you buy salsa, you must buy flour."
+    },
+    {
+      "id": "R38",
+      "text": "If you buy baking powder, you must not buy bread."
+    },
+    {
+      "id": "R39",
+      "text": "You cannot buy both salsa and almond milk."
+    },
+    {
+      "id": "R40",
+      "text": "If you buy paprika, you must buy tortillas."
+    },
+    {
+      "id": "R41",
+      "text": "If you don't buy almond milk and you don't buy chia seeds, you must not buy margarine."
+    },
+    {
+      "id": "R42",
+      "text": "If you don't buy onions, you must not buy flour."
+    },
+    {
+      "id": "R43",
+      "text": "If you buy tomato puree, you must not buy baking powder."
+    },
+    {
+      "id": "R44",
+      "text": "If you don't buy soy sauce, you must not buy watermelon."
+    },
+    {
+      "id": "R45",
+      "text": "If you buy cod, you must buy pears."
+    },
+    {
+      "id": "R46",
+      "text": "You must buy at least one of potatoes, soy sauce and leeks."
+    },
+    {
+      "id": "R47",
+      "text": "If you buy pears, you must buy raisins."
+    },
+    {
+      "id": "R48",
+      "text": "If you don't buy fish fingers and you buy margarine, you must not buy leeks."
+    },
+    {
+      "id": "R49",
+      "text": "If you buy greek yoghurt, you must not buy honey."
+    },
+    {
+      "id": "R50",
+      "text": "If you buy sponges, you must buy walnuts."
+    },
+    {
+      "id": "R51",
+      "text": "If you don't buy orange juice and you don't buy toothpaste, you must buy soy sauce."
+    },
+    {
+      "id": "R52",
+      "text": "If you buy pears, you must not buy honey."
+    },
+    {
+      "id": "R53",
+      "text": "If you buy eggs, you must buy honey."
+    },
+    {
+      "id": "R54",
+      "text": "If you buy apples, you must buy ice cream."
+    },
+    {
+      "id": "R55",
+      "text": "If you buy jam, you must buy green tea."
+    },
+    {
+      "id": "R56",
+      "text": "If you buy spinach, you must not buy onions."
+    },
+    {
+      "id": "R57",
+      "text": "If you don't buy flour, you must not buy black pepper."
+    },
+    {
+      "id": "R58",
+      "text": "If you buy mangoes and you don't buy mozzarella, you must not buy ice cream."
+    },
+    {
+      "id": "R59",
+      "text": "If you buy lemons, you must buy salmon."
+    },
+    {
+      "id": "R60",
+      "text": "If you don't buy sponges, you must not buy sea salt."
+    },
+    {
+      "id": "R61",
+      "text": "If you buy paprika and you don't buy cod, you must not buy rice."
+    },
+    {
+      "id": "R62",
+      "text": "If you don't buy tortillas, you must not buy pears."
+    },
+    {
+      "id": "R63",
+      "text": "If you don't buy flour, you buy hand soap and you don't buy tomato puree, you must not buy mushrooms."
+    },
+    {
+      "id": "R64",
+      "text": "You must buy at least one of apples and almond milk."
+    },
+    {
+      "id": "R65",
+      "text": "If you buy kidney beans and you buy eggs, you must not buy salsa."
+    },
+    {
+      "id": "R66",
+      "text": "If you buy mushrooms, you must buy kidney beans."
+    },
+    {
+      "id": "R67",
+      "text": "The packed lunches need some of these. Buy at least 2 of the following: oat milk, apple juice, chia seeds, kidney beans, almonds and greek yoghurt."
+    },
+    {
+      "id": "R68",
+      "text": "If you buy almond milk, you must not buy dark chocolate."
+    },
+    {
+      "id": "R69",
+      "text": "You cannot buy both cornflakes and lemons."
+    },
+    {
+      "id": "R70",
+      "text": "If you don't buy wholemeal bread and you buy salsa, you must not buy eggs."
+    },
+    {
+      "id": "R71",
+      "text": "You must buy at least one of baking powder and celery."
+    },
+    {
+      "id": "R72",
+      "text": "If you don't buy bin bags and you don't buy cornflakes, you must buy paprika."
+    },
+    {
+      "id": "R73",
+      "text": "If you buy dark chocolate, you must not buy ice cream."
+    },
+    {
+      "id": "R74",
+      "text": "If you buy tortillas, you must buy cod."
+    },
+    {
+      "id": "R75",
+      "text": "If you don't buy cod and you don't buy apple juice, you must not buy cheddar."
+    },
+    {
+      "id": "R76",
+      "text": "You must buy at least one of green tea and vanilla extract."
+    },
+    {
+      "id": "R77",
+      "text": "If you don't buy fish fingers, you must buy watermelon."
+    },
+    {
+      "id": "R78",
+      "text": "If you don't buy spinach and you don't buy potatoes, you must not buy sponges."
+    },
+    {
+      "id": "R79",
+      "text": "If you don't buy potatoes and you don't buy cheddar, you must buy toothpaste."
+    },
+    {
+      "id": "R80",
+      "text": "If you buy black pepper and you buy mangoes, you must buy strawberries."
+    },
+    {
+      "id": "R81",
+      "text": "If you don't buy apple juice and you don't buy black pepper, you must not buy watermelon."
+    },
+    {
+      "id": "R82",
+      "text": "You cannot buy both hand soap and rice."
+    },
+    {
+      "id": "R83",
+      "text": "If you buy salsa, you must buy black pepper."
+    },
+    {
+      "id": "R84",
+      "text": "If you don't buy toothpaste and you don't buy celery, you must buy margarine."
+    },
+    {
+      "id": "R85",
+      "text": "If you buy onions, you must buy almonds."
+    },
+    {
+      "id": "R86",
+      "text": "If you don't buy salmon, you don't buy strawberries and you don't buy rice, you must buy dark chocolate."
+    },
+    {
+      "id": "R87",
+      "text": "If you buy greek yoghurt, you must not buy olives."
+    },
+    {
+      "id": "R88",
+      "text": "If you don't buy mozzarella, you must buy cornflakes."
+    },
+    {
+      "id": "R89",
+      "text": "You cannot buy all of honey, flour and pears."
+    },
+    {
+      "id": "R90",
+      "text": "If you buy curry paste, you must buy at least one of margarine, mushrooms and kidney beans."
+    },
+    {
+      "id": "R91",
+      "text": "You must buy at least one of almonds and vanilla extract."
+    },
+    {
+      "id": "R92",
+      "text": "If you don't buy onions, you must not buy black pepper."
+    },
+    {
+      "id": "R93",
+      "text": "You cannot buy both vinegar and peppers."
+    },
+    {
+      "id": "R94",
+      "text": "If you don't buy celery, you must buy cheddar."
+    },
+    {
+      "id": "R95",
+      "text": "If you buy wholemeal bread, you must not buy cling film."
+    },
+    {
+      "id": "R96",
+      "text": "If you don't buy mushrooms, you must not buy watermelon."
+    },
+    {
+      "id": "R97",
+      "text": "If you don't buy almonds, you must not buy hand soap."
+    },
+    {
+      "id": "R98",
+      "text": "If you buy black pepper, you must buy at least one of pears and walnuts."
+    },
+    {
+      "id": "R99",
+      "text": "If you buy peppers, you must buy celery."
+    },
+    {
+      "id": "R100",
+      "text": "If you buy mangoes, you must buy spinach."
+    },
+    {
+      "id": "R101",
+      "text": "The treats budget is limited. You can buy at most 2 of these: strawberries, cling film, bread, mushrooms, sea salt, kidney beans and mozzarella."
+    },
+    {
+      "id": "R102",
+      "text": "If you don't buy fish fingers and you don't buy honey, you must not buy cheddar."
+    },
+    {
+      "id": "R103",
+      "text": "If you don't buy honey, you buy tortillas and you buy cumin, you must buy eggs."
+    }
+  ],
+  "rule_families": [],
+  "wishes": [
+    {
+      "id": "W1",
+      "text": "Lose 9 points if you buy bin bags and you don't buy vanilla extract.",
+      "points": 9
+    },
+    {
+      "id": "W2",
+      "text": "If you don't buy eggs and you buy olives, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W3",
+      "text": "You lose 5 points if you buy both bread and orange juice.",
+      "points": 5
+    },
+    {
+      "id": "W4",
+      "text": "You lose 1 point if you buy neither onions nor dark chocolate.",
+      "points": 1
+    },
+    {
+      "id": "W5",
+      "text": "You lose 2 points if you don't buy paprika and you buy sea salt.",
+      "points": 2
+    },
+    {
+      "id": "W6",
+      "text": "Lose 7 points if you don't buy vinegar.",
+      "points": 7
+    },
+    {
+      "id": "W7",
+      "text": "Lose 5 points if you buy orange juice and you don't buy leeks.",
+      "points": 5
+    },
+    {
+      "id": "W8",
+      "text": "If you buy none of leeks, olives and eggs, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W9",
+      "text": "Lose 5 points if you buy wholemeal bread.",
+      "points": 5
+    },
+    {
+      "id": "W10",
+      "text": "Lose 6 points if you buy neither sea salt nor oat milk.",
+      "points": 6
+    },
+    {
+      "id": "W11",
+      "text": "You lose 4 points if you buy neither blueberries nor apple juice.",
+      "points": 4
+    },
+    {
+      "id": "W12",
+      "text": "You lose 1 point if you buy both chia seeds and walnuts.",
+      "points": 1
+    },
+    {
+      "id": "W13",
+      "text": "If you don't buy chia seeds and you buy vinegar, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W14",
+      "text": "Lose 4 points if you buy ice cream, you buy apples and you don't buy raisins.",
+      "points": 4
+    },
+    {
+      "id": "W15",
+      "text": "You lose 6 points if you buy hand soap, you don't buy mushrooms and you don't buy apple juice.",
+      "points": 6
+    },
+    {
+      "id": "W16",
+      "text": "You lose 3 points if you buy neither onions nor raisins.",
+      "points": 3
+    },
+    {
+      "id": "W17",
+      "text": "Lose 8 points if you buy kidney beans.",
+      "points": 8
+    },
+    {
+      "id": "W18",
+      "text": "If you buy greek yoghurt, you don't buy lemons and you don't buy soy sauce, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W19",
+      "text": "You rarely finish jam before it goes off. You lose 1 point if you buy jam.",
+      "points": 1
+    },
+    {
+      "id": "W20",
+      "text": "Lose 8 points if you buy both potatoes and rice.",
+      "points": 8
+    },
+    {
+      "id": "W21",
+      "text": "If you don't buy potatoes and you buy bread, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W22",
+      "text": "You lose 4 points if you don't buy strawberries and you buy cornflakes.",
+      "points": 4
+    },
+    {
+      "id": "W23",
+      "text": "Lose 4 points if you buy cornflakes.",
+      "points": 4
+    },
+    {
+      "id": "W24",
+      "text": "If you buy neither tortillas nor paprika, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W25",
+      "text": "Nobody at home is keen on olives. You lose 5 points if you buy olives.",
+      "points": 5
+    },
+    {
+      "id": "W26",
+      "text": "Lose 6 points if you don't buy honey, you don't buy olives and you buy greek yoghurt.",
+      "points": 6
+    },
+    {
+      "id": "W27",
+      "text": "You rarely finish almonds before it goes off. Lose 3 points if you buy almonds.",
+      "points": 3
+    },
+    {
+      "id": "W28",
+      "text": "You lose 9 points if you don't buy mozzarella.",
+      "points": 9
+    },
+    {
+      "id": "W29",
+      "text": "You lose 2 points if you don't buy cumin and you buy chia seeds.",
+      "points": 2
+    },
+    {
+      "id": "W30",
+      "text": "If you buy lemons, you don't buy soy sauce and you buy cumin, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W31",
+      "text": "Salsa would stretch this week's budget. You lose 6 points if you buy salsa.",
+      "points": 6
+    },
+    {
+      "id": "W32",
+      "text": "If you buy both blueberries and curry paste, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W33",
+      "text": "If you buy green tea, you buy jam and you don't buy oat milk, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W34",
+      "text": "You lose 5 points if you don't buy ice cream and you buy orange juice.",
+      "points": 5
+    },
+    {
+      "id": "W35",
+      "text": "Lose 3 points if you buy toothpaste.",
+      "points": 3
+    },
+    {
+      "id": "W36",
+      "text": "You lose 1 point if you buy both oat milk and walnuts.",
+      "points": 1
+    },
+    {
+      "id": "W37",
+      "text": "You've been craving salsa. Lose 2 points if you don't buy salsa.",
+      "points": 2
+    },
+    {
+      "id": "W38",
+      "text": "If you don't buy cling film, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W39",
+      "text": "Toothpaste would stretch this week's budget. If you buy toothpaste, you lose 2 points.",
+      "points": 2
+    },
+    {
+      "id": "W40",
+      "text": "You lose 5 points if you don't buy greek yoghurt, you buy flour and you buy mushrooms.",
+      "points": 5
+    },
+    {
+      "id": "W41",
+      "text": "Apple juice would stretch this week's budget. Lose 3 points if you buy apple juice.",
+      "points": 3
+    },
+    {
+      "id": "W42",
+      "text": "You've been craving mozzarella. If you don't buy mozzarella, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W43",
+      "text": "If you don't buy lemons, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W44",
+      "text": "You lose 8 points if you don't buy pears, you buy tortillas and you don't buy almonds.",
+      "points": 8
+    },
+    {
+      "id": "W45",
+      "text": "Nobody at home is keen on cumin. Lose 4 points if you buy cumin.",
+      "points": 4
+    },
+    {
+      "id": "W46",
+      "text": "You lose 7 points if you buy flour and you don't buy hand soap.",
+      "points": 7
+    },
+    {
+      "id": "W47",
+      "text": "You lose 6 points if you buy oranges.",
+      "points": 6
+    },
+    {
+      "id": "W48",
+      "text": "You rarely finish soy sauce before it goes off. You lose 2 points if you buy soy sauce.",
+      "points": 2
+    },
+    {
+      "id": "W49",
+      "text": "You lose 8 points if you buy both celery and cheddar.",
+      "points": 8
+    },
+    {
+      "id": "W50",
+      "text": "If you don't buy vinegar, you don't buy green tea and you buy vanilla extract, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W51",
+      "text": "Lose 4 points if you buy neither honey nor spinach.",
+      "points": 4
+    },
+    {
+      "id": "W52",
+      "text": "You lose 3 points if you buy cheddar and you don't buy salmon.",
+      "points": 3
+    },
+    {
+      "id": "W53",
+      "text": "If you don't buy wholemeal bread, you lose 2 points.",
+      "points": 2
+    },
+    {
+      "id": "W54",
+      "text": "If you buy both bin bags and potatoes, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W55",
+      "text": "You've been craving hand soap. You lose 1 point if you don't buy hand soap.",
+      "points": 1
+    },
+    {
+      "id": "W56",
+      "text": "If you buy jam and you don't buy almonds, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W57",
+      "text": "You lose 1 point if you buy neither tomato puree nor olives.",
+      "points": 1
+    },
+    {
+      "id": "W58",
+      "text": "If you buy sponges and you don't buy walnuts, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W59",
+      "text": "If you buy peppers, you lose 3 points.",
+      "points": 3
+    },
+    {
+      "id": "W60",
+      "text": "You've been craving mangoes. Lose 7 points if you don't buy mangoes.",
+      "points": 7
+    },
+    {
+      "id": "W61",
+      "text": "Lose 1 point if you don't buy cling film.",
+      "points": 1
+    },
+    {
+      "id": "W62",
+      "text": "If you buy both tomato puree and fish fingers, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W63",
+      "text": "You lose 1 point if you buy neither spinach nor black pepper.",
+      "points": 1
+    },
+    {
+      "id": "W64",
+      "text": "If you buy neither fish fingers nor black pepper, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W65",
+      "text": "You've been craving peppers. You lose 4 points if you don't buy peppers.",
+      "points": 4
+    },
+    {
+      "id": "W66",
+      "text": "You lose 5 points if you buy neither spinach nor mangoes.",
+      "points": 5
+    },
+    {
+      "id": "W67",
+      "text": "If you buy paprika, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W68",
+      "text": "The family asked for fish fingers. You lose 4 points if you don't buy fish fingers.",
+      "points": 4
+    },
+    {
+      "id": "W69",
+      "text": "You lose 7 points if you buy curry paste and you don't buy apples.",
+      "points": 7
+    }
+  ],
+  "wish_families": [],
+  "answer_format": {
+    "description": "Submit one JSON object. 'plan' must give true (YES) or false (NO) for every decision id. 'points_lost' is the total points your plan loses. 'justification' is free text. 'proof' is optional: groups of wishes that the cited rules make impossible to meet all together; each group says how many of its wishes must be broken at least (a wish is broken when it is not met). Groups must not share wishes. Proven groups earn proof credit.",
+    "example": {
+      "task_id": "t_6bfc6f24e3",
+      "plan": {
+        "D01": true,
+        "D02": true,
+        "D03": true
+      },
+      "points_lost": 0,
+      "justification": "...",
+      "proof": [
+        {
+          "wishes": [
+            "W1",
+            "W2"
+          ],
+          "rules": [
+            "R1"
+          ],
+          "min_broken": 1
+        }
+      ]
+    }
+  },
+  "scoring": {
+    "quality_points": 90,
+    "claim_points": 10,
+    "proof_points": 0
+  },
+  "counts": {
+    "decisions": 60,
+    "rules": 103,
+    "wishes": 69
+  }
+}

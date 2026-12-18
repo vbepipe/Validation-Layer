@@ -1,0 +1,121 @@
+A parcel company has 7 identical vans at the warehouse W. Together they must deliver to every customer (A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, X, Y, Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS, AT, AU, AV and AX), and each van that is used starts and ends at W.
+Find the plan with the least total driving time, summed over all vans, that obeys every rule.
+Every van is 3.2 m tall and carries 11.5 t per axle.
+Each van carries at most 22 parcels, all loaded at the warehouse.
+A van's working time, driving plus deliveries from leaving W until it is back at W, must not exceed 1073 minutes.
+
+Parcels per customer:
+A: 1 parcel
+B: 1 parcel
+C: 1 parcel
+D: 2 parcels
+E: 3 parcels
+F: 1 parcel
+G: 2 parcels
+H: 5 parcels
+I: 3 parcels
+J: 1 parcel
+K: 1 parcel
+L: 5 parcels
+M: 3 parcels
+N: 1 parcel
+O: 1 parcel
+P: 1 parcel
+Q: 1 parcel
+R: 1 parcel
+S: 1 parcel
+T: 2 parcels
+U: 1 parcel
+V: 2 parcels
+X: 1 parcel
+Y: 1 parcel
+Z: 2 parcels
+AA: 3 parcels
+AB: 5 parcels
+AC: 5 parcels
+AD: 1 parcel
+AE: 1 parcel
+AF: 1 parcel
+AG: 3 parcels
+AH: 2 parcels
+AI: 2 parcels
+AJ: 1 parcel
+AK: 1 parcel
+AL: 1 parcel
+AM: 1 parcel
+AN: 1 parcel
+AO: 5 parcels
+AP: 5 parcels
+AQ: 4 parcels
+AR: 1 parcel
+AS: 1 parcel
+AT: 4 parcels
+AU: 4 parcels
+AV: 5 parcels
+AX: 4 parcels
+
+Every road's value is in the attached file vrp-provable-81e4ba3bc209-values.csv (columns from, to, value, in min); each value applies in both directions unless a road note says otherwise. The attached file vrp-provable-81e4ba3bc209-task.json holds the whole task as JSON.
+
+Road notes:
+Driving B → I takes 1.85× as long because of a school zone.
+Driving E → L takes 1.58× as long because of a lane closure.
+Driving H → AH takes 2.55× as long because of evening traffic.
+Driving H → AQ takes 2.41× as long because of a lane closure.
+Driving I → AC takes 1.21× as long because of evening traffic.
+Driving K → AE takes 1.15× as long because of evening traffic.
+Driving O → C takes 1.49× as long because of a lane closure.
+Driving O → AR takes 2.81× as long because of a lane closure.
+Driving S → AB takes 1.6× as long because of a lane closure.
+Driving T → AB takes 2.19× as long because of a school zone.
+Driving Y → AJ takes 2.01× as long because of a lane closure.
+Driving AA → N takes 2.49× as long because of a lane closure.
+Driving AB → F takes 1.83× as long because of a lane closure.
+Driving AD → AG takes 1.17× as long because of a lane closure.
+Driving AD → AS takes 1.5× as long because of a lane closure.
+Driving AO → U takes 2.1× as long because of a lane closure.
+Driving AX → G takes 1.48× as long because of roadworks.
+
+Rules:
+R1. AV and Z must be on the same route, with AV delivered first.
+R2. The road between N and R is closed.
+R3. X and F must be on the same route, with X delivered first.
+R4. AS must be the last delivery on its route.
+R5. A 3.0 m height limit applies on the road between P and U.
+R6. The road between R and AJ is closed.
+R7. K must receive its delivery by 17:49.
+R8. The van that serves AE must arrive there for its delivery no later than 18:01.
+R9. E must be the first delivery on its route.
+R10. The road between AQ and AT passes under a bridge with 2.9 m clearance.
+R11. A bridge on the road between D and L carries at most 7.5 t per axle.
+R12. B, G, I, AG and AX are priority: on each route, deliver to priority customers before any other customer.
+R13. Priority customers T and AV must get their deliveries before any other customer on the same route.
+R14. A 3.1 m height limit applies on the road between A and AK.
+R15. G and AC must be on the same route, with G delivered first.
+R16. The van that serves AQ must arrive there for its delivery no later than 12:19.
+R17. A, H, AI and AQ are priority: on each route, deliver to priority customers before any other customer.
+R18. Priority customers E, L, AN and AO must get their deliveries before any other customer on the same route.
+R19. AX must come first on the route that serves it.
+R20. AE must be the last delivery on its route.
+R21. The road between O and AQ is closed.
+R22. The road between W and AU is closed.
+R23. H must come first on the route that serves it.
+R24. A, AP and AS are priority: a van must reach all of them for delivery by 18:59.
+R25. Roadworks close the road between B and AF in both directions.
+R26. Priority customers T, X, AB and AV must get their deliveries before any other customer on the same route.
+R27. V and C must be on the same route, with V delivered first.
+R28. E must receive its delivery by 11:41.
+R29. The van that serves C must arrive there for its delivery no later than 22:39.
+R30. AV must come first on the route that serves it.
+R31. Q and AL must be on the same route, with Q delivered first.
+R32. One van must deliver to both O and AR, reaching O first.
+R33. AJ must come last on the route that serves it.
+R34. B and I must be on the same route, with B delivered first.
+R35. Priority customers AC, AD and AL must each get their delivery by 17:04.
+R36. Roadworks close the road between X and AP in both directions.
+
+Each value applies in both directions unless a road note says otherwise.
+A van may pass through any location, including the warehouse, as often as it likes.
+Each customer gets exactly one delivery, from one van.
+Passing through the warehouse does not reload a van.
+Every van leaves the warehouse at 08:00 and never waits: a delivery happens when the van arrives and takes 5 minutes; passing through takes none. The total counts driving time only. A deadline is met if the van arrives by that time.
+End your answer with one `Route: W → … → W` line per van used, then one `Total: <number>` line.

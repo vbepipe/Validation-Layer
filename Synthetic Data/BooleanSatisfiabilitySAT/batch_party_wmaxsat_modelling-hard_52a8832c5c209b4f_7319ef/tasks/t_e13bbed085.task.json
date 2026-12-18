@@ -1,0 +1,2324 @@
+{
+  "schema_version": "1.0",
+  "task_id": "t_e13bbed085",
+  "theme": "party",
+  "level": "modelling",
+  "difficulty": "hard",
+  "presentation": "story",
+  "problem_type": "weighted_maxsat",
+  "weight_style": "graded",
+  "goal_wording": "minimise",
+  "title": "Guest list for your flatmate's farewell dinner",
+  "story": "You are hosting your flatmate's farewell dinner on Saturday. There are 120 people you could invite. Some combinations don't work, and some guests matter more to you than others. (Background only: the reasons given next to some rules and wishes are colour; only the rule and wish statements themselves count.)",
+  "objective": "Decide YES or NO for every decision. Your plan must follow every rule. Each wish states exactly when its points are lost. Lose as few points as possible in total, and explain why no valid plan can lose fewer.",
+  "total_points": 705,
+  "decisions": [
+    {
+      "id": "D001",
+      "name": "Beatriz",
+      "question": "Invite Beatriz?"
+    },
+    {
+      "id": "D002",
+      "name": "Lars",
+      "question": "Invite Lars?"
+    },
+    {
+      "id": "D003",
+      "name": "Farah",
+      "question": "Invite Farah?"
+    },
+    {
+      "id": "D004",
+      "name": "Selin",
+      "question": "Invite Selin?"
+    },
+    {
+      "id": "D005",
+      "name": "Sadia",
+      "question": "Invite Sadia?"
+    },
+    {
+      "id": "D006",
+      "name": "Xavier",
+      "question": "Invite Xavier?"
+    },
+    {
+      "id": "D007",
+      "name": "Ishaan",
+      "question": "Invite Ishaan?"
+    },
+    {
+      "id": "D008",
+      "name": "Cosmin",
+      "question": "Invite Cosmin?"
+    },
+    {
+      "id": "D009",
+      "name": "Yara",
+      "question": "Invite Yara?"
+    },
+    {
+      "id": "D010",
+      "name": "Jamal",
+      "question": "Invite Jamal?"
+    },
+    {
+      "id": "D011",
+      "name": "Gwen",
+      "question": "Invite Gwen?"
+    },
+    {
+      "id": "D012",
+      "name": "Sara",
+      "question": "Invite Sara?"
+    },
+    {
+      "id": "D013",
+      "name": "Chiara",
+      "question": "Invite Chiara?"
+    },
+    {
+      "id": "D014",
+      "name": "Samir",
+      "question": "Invite Samir?"
+    },
+    {
+      "id": "D015",
+      "name": "Zanele",
+      "question": "Invite Zanele?"
+    },
+    {
+      "id": "D016",
+      "name": "Gaurav",
+      "question": "Invite Gaurav?"
+    },
+    {
+      "id": "D017",
+      "name": "Mira",
+      "question": "Invite Mira?"
+    },
+    {
+      "id": "D018",
+      "name": "Pavel",
+      "question": "Invite Pavel?"
+    },
+    {
+      "id": "D019",
+      "name": "Kiran",
+      "question": "Invite Kiran?"
+    },
+    {
+      "id": "D020",
+      "name": "Gulnara",
+      "question": "Invite Gulnara?"
+    },
+    {
+      "id": "D021",
+      "name": "Lin",
+      "question": "Invite Lin?"
+    },
+    {
+      "id": "D022",
+      "name": "Mariam",
+      "question": "Invite Mariam?"
+    },
+    {
+      "id": "D023",
+      "name": "Noor",
+      "question": "Invite Noor?"
+    },
+    {
+      "id": "D024",
+      "name": "Zoltan",
+      "question": "Invite Zoltan?"
+    },
+    {
+      "id": "D025",
+      "name": "Omar",
+      "question": "Invite Omar?"
+    },
+    {
+      "id": "D026",
+      "name": "Benedikt",
+      "question": "Invite Benedikt?"
+    },
+    {
+      "id": "D027",
+      "name": "Pedro",
+      "question": "Invite Pedro?"
+    },
+    {
+      "id": "D028",
+      "name": "Vera",
+      "question": "Invite Vera?"
+    },
+    {
+      "id": "D029",
+      "name": "Fiona",
+      "question": "Invite Fiona?"
+    },
+    {
+      "id": "D030",
+      "name": "Nikhil",
+      "question": "Invite Nikhil?"
+    },
+    {
+      "id": "D031",
+      "name": "Ibrahim",
+      "question": "Invite Ibrahim?"
+    },
+    {
+      "id": "D032",
+      "name": "Cecilia",
+      "question": "Invite Cecilia?"
+    },
+    {
+      "id": "D033",
+      "name": "Eamon",
+      "question": "Invite Eamon?"
+    },
+    {
+      "id": "D034",
+      "name": "Alibek",
+      "question": "Invite Alibek?"
+    },
+    {
+      "id": "D035",
+      "name": "Gonzalo",
+      "question": "Invite Gonzalo?"
+    },
+    {
+      "id": "D036",
+      "name": "Aisha",
+      "question": "Invite Aisha?"
+    },
+    {
+      "id": "D037",
+      "name": "Deepa",
+      "question": "Invite Deepa?"
+    },
+    {
+      "id": "D038",
+      "name": "Akira",
+      "question": "Invite Akira?"
+    },
+    {
+      "id": "D039",
+      "name": "Zeynep",
+      "question": "Invite Zeynep?"
+    },
+    {
+      "id": "D040",
+      "name": "Idris",
+      "question": "Invite Idris?"
+    },
+    {
+      "id": "D041",
+      "name": "Uma",
+      "question": "Invite Uma?"
+    },
+    {
+      "id": "D042",
+      "name": "Olga",
+      "question": "Invite Olga?"
+    },
+    {
+      "id": "D043",
+      "name": "Rohan",
+      "question": "Invite Rohan?"
+    },
+    {
+      "id": "D044",
+      "name": "Kamal",
+      "question": "Invite Kamal?"
+    },
+    {
+      "id": "D045",
+      "name": "Rahul",
+      "question": "Invite Rahul?"
+    },
+    {
+      "id": "D046",
+      "name": "Rhea",
+      "question": "Invite Rhea?"
+    },
+    {
+      "id": "D047",
+      "name": "Lea",
+      "question": "Invite Lea?"
+    },
+    {
+      "id": "D048",
+      "name": "Priya",
+      "question": "Invite Priya?"
+    },
+    {
+      "id": "D049",
+      "name": "Emeka",
+      "question": "Invite Emeka?"
+    },
+    {
+      "id": "D050",
+      "name": "Alessia",
+      "question": "Invite Alessia?"
+    },
+    {
+      "id": "D051",
+      "name": "Camila",
+      "question": "Invite Camila?"
+    },
+    {
+      "id": "D052",
+      "name": "Ingrid",
+      "question": "Invite Ingrid?"
+    },
+    {
+      "id": "D053",
+      "name": "Anaya",
+      "question": "Invite Anaya?"
+    },
+    {
+      "id": "D054",
+      "name": "Sergei",
+      "question": "Invite Sergei?"
+    },
+    {
+      "id": "D055",
+      "name": "Imani",
+      "question": "Invite Imani?"
+    },
+    {
+      "id": "D056",
+      "name": "Giulia",
+      "question": "Invite Giulia?"
+    },
+    {
+      "id": "D057",
+      "name": "Greta",
+      "question": "Invite Greta?"
+    },
+    {
+      "id": "D058",
+      "name": "Chen",
+      "question": "Invite Chen?"
+    },
+    {
+      "id": "D059",
+      "name": "Lena",
+      "question": "Invite Lena?"
+    },
+    {
+      "id": "D060",
+      "name": "Dario",
+      "question": "Invite Dario?"
+    },
+    {
+      "id": "D061",
+      "name": "Ewa",
+      "question": "Invite Ewa?"
+    },
+    {
+      "id": "D062",
+      "name": "Obi",
+      "question": "Invite Obi?"
+    },
+    {
+      "id": "D063",
+      "name": "Bao",
+      "question": "Invite Bao?"
+    },
+    {
+      "id": "D064",
+      "name": "Isaac",
+      "question": "Invite Isaac?"
+    },
+    {
+      "id": "D065",
+      "name": "Oskar",
+      "question": "Invite Oskar?"
+    },
+    {
+      "id": "D066",
+      "name": "Luis",
+      "question": "Invite Luis?"
+    },
+    {
+      "id": "D067",
+      "name": "Freya",
+      "question": "Invite Freya?"
+    },
+    {
+      "id": "D068",
+      "name": "Dalia",
+      "question": "Invite Dalia?"
+    },
+    {
+      "id": "D069",
+      "name": "Sina",
+      "question": "Invite Sina?"
+    },
+    {
+      "id": "D070",
+      "name": "Aneesh",
+      "question": "Invite Aneesh?"
+    },
+    {
+      "id": "D071",
+      "name": "Hana",
+      "question": "Invite Hana?"
+    },
+    {
+      "id": "D072",
+      "name": "Esra",
+      "question": "Invite Esra?"
+    },
+    {
+      "id": "D073",
+      "name": "Astrid",
+      "question": "Invite Astrid?"
+    },
+    {
+      "id": "D074",
+      "name": "Tariq",
+      "question": "Invite Tariq?"
+    },
+    {
+      "id": "D075",
+      "name": "Ming",
+      "question": "Invite Ming?"
+    },
+    {
+      "id": "D076",
+      "name": "Paolo",
+      "question": "Invite Paolo?"
+    },
+    {
+      "id": "D077",
+      "name": "Hamid",
+      "question": "Invite Hamid?"
+    },
+    {
+      "id": "D078",
+      "name": "Zainab",
+      "question": "Invite Zainab?"
+    },
+    {
+      "id": "D079",
+      "name": "Neha",
+      "question": "Invite Neha?"
+    },
+    {
+      "id": "D080",
+      "name": "Lucia",
+      "question": "Invite Lucia?"
+    },
+    {
+      "id": "D081",
+      "name": "Jonas",
+      "question": "Invite Jonas?"
+    },
+    {
+      "id": "D082",
+      "name": "Adil",
+      "question": "Invite Adil?"
+    },
+    {
+      "id": "D083",
+      "name": "Joaquin",
+      "question": "Invite Joaquin?"
+    },
+    {
+      "id": "D084",
+      "name": "Aarav",
+      "question": "Invite Aarav?"
+    },
+    {
+      "id": "D085",
+      "name": "Mei",
+      "question": "Invite Mei?"
+    },
+    {
+      "id": "D086",
+      "name": "Mads",
+      "question": "Invite Mads?"
+    },
+    {
+      "id": "D087",
+      "name": "Bjorn",
+      "question": "Invite Bjorn?"
+    },
+    {
+      "id": "D088",
+      "name": "Adebayo",
+      "question": "Invite Adebayo?"
+    },
+    {
+      "id": "D089",
+      "name": "Ruth",
+      "question": "Invite Ruth?"
+    },
+    {
+      "id": "D090",
+      "name": "Leopold",
+      "question": "Invite Leopold?"
+    },
+    {
+      "id": "D091",
+      "name": "Aiko",
+      "question": "Invite Aiko?"
+    },
+    {
+      "id": "D092",
+      "name": "Saanvi",
+      "question": "Invite Saanvi?"
+    },
+    {
+      "id": "D093",
+      "name": "Elin",
+      "question": "Invite Elin?"
+    },
+    {
+      "id": "D094",
+      "name": "Kenji",
+      "question": "Invite Kenji?"
+    },
+    {
+      "id": "D095",
+      "name": "Wei",
+      "question": "Invite Wei?"
+    },
+    {
+      "id": "D096",
+      "name": "Aoife",
+      "question": "Invite Aoife?"
+    },
+    {
+      "id": "D097",
+      "name": "Nadia",
+      "question": "Invite Nadia?"
+    },
+    {
+      "id": "D098",
+      "name": "Asha",
+      "question": "Invite Asha?"
+    },
+    {
+      "id": "D099",
+      "name": "Jakob",
+      "question": "Invite Jakob?"
+    },
+    {
+      "id": "D100",
+      "name": "Amina",
+      "question": "Invite Amina?"
+    },
+    {
+      "id": "D101",
+      "name": "Tamar",
+      "question": "Invite Tamar?"
+    },
+    {
+      "id": "D102",
+      "name": "Kemal",
+      "question": "Invite Kemal?"
+    },
+    {
+      "id": "D103",
+      "name": "Wanjiru",
+      "question": "Invite Wanjiru?"
+    },
+    {
+      "id": "D104",
+      "name": "Rafael",
+      "question": "Invite Rafael?"
+    },
+    {
+      "id": "D105",
+      "name": "Mansur",
+      "question": "Invite Mansur?"
+    },
+    {
+      "id": "D106",
+      "name": "Fredrik",
+      "question": "Invite Fredrik?"
+    },
+    {
+      "id": "D107",
+      "name": "Anika",
+      "question": "Invite Anika?"
+    },
+    {
+      "id": "D108",
+      "name": "Aditi",
+      "question": "Invite Aditi?"
+    },
+    {
+      "id": "D109",
+      "name": "Callum",
+      "question": "Invite Callum?"
+    },
+    {
+      "id": "D110",
+      "name": "Soren",
+      "question": "Invite Soren?"
+    },
+    {
+      "id": "D111",
+      "name": "Anahit",
+      "question": "Invite Anahit?"
+    },
+    {
+      "id": "D112",
+      "name": "Moritz",
+      "question": "Invite Moritz?"
+    },
+    {
+      "id": "D113",
+      "name": "Thabo",
+      "question": "Invite Thabo?"
+    },
+    {
+      "id": "D114",
+      "name": "Marta",
+      "question": "Invite Marta?"
+    },
+    {
+      "id": "D115",
+      "name": "Leon",
+      "question": "Invite Leon?"
+    },
+    {
+      "id": "D116",
+      "name": "Halima",
+      "question": "Invite Halima?"
+    },
+    {
+      "id": "D117",
+      "name": "Ravi",
+      "question": "Invite Ravi?"
+    },
+    {
+      "id": "D118",
+      "name": "Theo",
+      "question": "Invite Theo?"
+    },
+    {
+      "id": "D119",
+      "name": "Javier",
+      "question": "Invite Javier?"
+    },
+    {
+      "id": "D120",
+      "name": "Keanu",
+      "question": "Invite Keanu?"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "text": "If Fredrik is invited, Ibrahim must not be invited."
+    },
+    {
+      "id": "R2",
+      "text": "If Vera is not invited, Rohan must be invited."
+    },
+    {
+      "id": "R3",
+      "text": "Emeka and Priya cannot both be invited."
+    },
+    {
+      "id": "R4",
+      "text": "If Xavier is invited, Dalia must not be invited."
+    },
+    {
+      "id": "R5",
+      "text": "If Wanjiru is invited, Freya must not be invited."
+    },
+    {
+      "id": "R6",
+      "text": "If Rafael is invited, Leon must be invited."
+    },
+    {
+      "id": "R7",
+      "text": "If Imani is not invited and Zeynep is invited, Astrid must be invited."
+    },
+    {
+      "id": "R8",
+      "text": "If Freya is invited and Lucia is invited, Lin must be invited."
+    },
+    {
+      "id": "R9",
+      "text": "If Idris is invited, Selin must be invited."
+    },
+    {
+      "id": "R10",
+      "text": "If Isaac is invited, Noor must be invited."
+    },
+    {
+      "id": "R11",
+      "text": "If Eamon is not invited, Anika must not be invited."
+    },
+    {
+      "id": "R12",
+      "text": "If Luis is not invited, Rafael must be invited."
+    },
+    {
+      "id": "R13",
+      "text": "If Soren is invited, Freya is invited and Esra is not invited, Farah must be invited."
+    },
+    {
+      "id": "R14",
+      "text": "If Aisha is not invited, Pedro must not be invited."
+    },
+    {
+      "id": "R15",
+      "text": "If Cecilia is invited and Javier is invited, Pedro must be invited."
+    },
+    {
+      "id": "R16",
+      "text": "If Gwen is invited, Sina is invited and Cecilia is invited, Lars must be invited."
+    },
+    {
+      "id": "R17",
+      "text": "Your book club expects some of its members to be there. You must invite at least 2 of the following people: Bao, Cecilia, Wanjiru, Jamal, Zainab and Javier."
+    },
+    {
+      "id": "R18",
+      "text": "If Nikhil is not invited, Joaquin must not be invited."
+    },
+    {
+      "id": "R19",
+      "text": "At least 1 of these people must be invited: Lin, Fredrik, Priya, Mads, Aditi and Sadia."
+    },
+    {
+      "id": "R20",
+      "text": "If Mira is invited and Uma is invited, Rhea must not be invited."
+    },
+    {
+      "id": "R21",
+      "text": "At least one of Samir and Imani must be invited."
+    },
+    {
+      "id": "R22",
+      "text": "These are your teammates from the five-a-side league. At least 2 of these people must be invited: Sergei, Kiran, Yara, Asha, Ravi and Anahit."
+    },
+    {
+      "id": "R23",
+      "text": "If Astrid is invited, Giulia must be invited."
+    },
+    {
+      "id": "R24",
+      "text": "If Anika is invited and Pavel is not invited, Lucia must not be invited."
+    },
+    {
+      "id": "R25",
+      "text": "If Alibek is invited, Deepa is invited and Luis is invited, Theo must not be invited."
+    },
+    {
+      "id": "R26",
+      "text": "If Gulnara is invited, Rafael must not be invited."
+    },
+    {
+      "id": "R27",
+      "text": "If Freya is invited, Mariam must be invited."
+    },
+    {
+      "id": "R28",
+      "text": "If Joaquin is not invited, Selin must not be invited."
+    },
+    {
+      "id": "R29",
+      "text": "If Callum is invited, Olga must not be invited."
+    },
+    {
+      "id": "R30",
+      "text": "If Noor is not invited and Keanu is invited, Cosmin must be invited."
+    },
+    {
+      "id": "R31",
+      "text": "If Sara is invited and Olga is invited, Hamid must be invited."
+    },
+    {
+      "id": "R32",
+      "text": "If Paolo is invited, Zanele must be invited."
+    },
+    {
+      "id": "R33",
+      "text": "If Imani is invited, Kamal must not be invited."
+    },
+    {
+      "id": "R34",
+      "text": "If Moritz is invited, Alibek must not be invited."
+    },
+    {
+      "id": "R35",
+      "text": "If Mei is invited, Hamid must be invited."
+    },
+    {
+      "id": "R36",
+      "text": "If Greta is invited, Rhea must be invited."
+    },
+    {
+      "id": "R37",
+      "text": "If Greta is invited, Vera is invited and Kamal is invited, Marta must not be invited."
+    },
+    {
+      "id": "R38",
+      "text": "If Tamar is invited, Omar must be invited."
+    },
+    {
+      "id": "R39",
+      "text": "If Ruth is invited, Amina must not be invited."
+    },
+    {
+      "id": "R40",
+      "text": "If Sadia is invited, Ravi must be invited."
+    },
+    {
+      "id": "R41",
+      "text": "These friends would all need the spare room. No more than 6 of the following people can be invited: Tamar, Ming, Rhea, Uma, Noor, Lena, Adebayo and Thabo."
+    },
+    {
+      "id": "R42",
+      "text": "If Lena is not invited, Ibrahim must not be invited."
+    },
+    {
+      "id": "R43",
+      "text": "If Aarav is invited, Halima must not be invited."
+    },
+    {
+      "id": "R44",
+      "text": "If Farah is invited and Bjorn is invited, Amina must not be invited."
+    },
+    {
+      "id": "R45",
+      "text": "If Asha is invited, Zainab must not be invited."
+    },
+    {
+      "id": "R46",
+      "text": "Xavier and Tariq cannot both be invited."
+    },
+    {
+      "id": "R47",
+      "text": "If Zeynep is invited, Aisha must not be invited."
+    },
+    {
+      "id": "R48",
+      "text": "Jonas and Lars cannot both be invited."
+    },
+    {
+      "id": "R49",
+      "text": "If Beatriz is invited and Zeynep is not invited, Hana must not be invited."
+    },
+    {
+      "id": "R50",
+      "text": "If Kemal is invited, Thabo must be invited."
+    },
+    {
+      "id": "R51",
+      "text": "At least one of Leopold and Ewa must be invited."
+    },
+    {
+      "id": "R52",
+      "text": "If Aarav is invited and Akira is invited, Eamon must not be invited."
+    },
+    {
+      "id": "R53",
+      "text": "If Nadia is invited, Fiona must be invited."
+    },
+    {
+      "id": "R54",
+      "text": "If Leopold is not invited, Obi must not be invited."
+    },
+    {
+      "id": "R55",
+      "text": "If Uma is invited and Ming is not invited, Luis must not be invited."
+    },
+    {
+      "id": "R56",
+      "text": "If Sergei is not invited, Soren must be invited."
+    },
+    {
+      "id": "R57",
+      "text": "If Kamal is invited, Benedikt must not be invited."
+    },
+    {
+      "id": "R58",
+      "text": "Wei and Luis cannot both be invited."
+    },
+    {
+      "id": "R59",
+      "text": "If Thabo is not invited and Jamal is invited, Cecilia must not be invited."
+    },
+    {
+      "id": "R60",
+      "text": "Sina must be invited."
+    },
+    {
+      "id": "R61",
+      "text": "If Lin is invited and Rafael is invited, Tariq must be invited."
+    },
+    {
+      "id": "R62",
+      "text": "At least one of Selin, Leon and Moritz must be invited."
+    },
+    {
+      "id": "R63",
+      "text": "If Neha is invited and Anika is not invited, Nadia must not be invited."
+    },
+    {
+      "id": "R64",
+      "text": "If Ishaan is not invited and Farah is invited, Oskar must not be invited."
+    },
+    {
+      "id": "R65",
+      "text": "If Mansur is invited and Mads is not invited, Aoife must not be invited."
+    },
+    {
+      "id": "R66",
+      "text": "If Zoltan is invited and Esra is invited, Rhea must be invited."
+    },
+    {
+      "id": "R67",
+      "text": "If Hamid is invited, Anaya must not be invited."
+    },
+    {
+      "id": "R68",
+      "text": "If Olga is not invited, Aiko must be invited."
+    },
+    {
+      "id": "R69",
+      "text": "If Chiara is invited, Dario must be invited."
+    },
+    {
+      "id": "R70",
+      "text": "Mariam and Vera cannot both be invited."
+    },
+    {
+      "id": "R71",
+      "text": "If Ravi is invited, Gaurav must be invited."
+    },
+    {
+      "id": "R72",
+      "text": "If Benedikt is invited, Omar must not be invited."
+    },
+    {
+      "id": "R73",
+      "text": "If Idris is not invited, Kiran must not be invited."
+    },
+    {
+      "id": "R74",
+      "text": "If Wanjiru is invited, Dalia must be invited."
+    },
+    {
+      "id": "R75",
+      "text": "If Javier is invited, Bao must be invited."
+    },
+    {
+      "id": "R76",
+      "text": "If Gwen is not invited, Rhea must be invited."
+    },
+    {
+      "id": "R77",
+      "text": "If Lin is not invited and Mira is not invited, Oskar must not be invited."
+    },
+    {
+      "id": "R78",
+      "text": "If Selin is not invited, Halima must not be invited."
+    },
+    {
+      "id": "R79",
+      "text": "At least one of Bjorn and Moritz must be invited."
+    },
+    {
+      "id": "R80",
+      "text": "If Omar is not invited and Mads is invited, Rahul must be invited."
+    },
+    {
+      "id": "R81",
+      "text": "If Bao is invited and Ewa is invited, Leopold must not be invited."
+    },
+    {
+      "id": "R82",
+      "text": "If Amina is invited and Lars is invited, Chen must not be invited."
+    },
+    {
+      "id": "R83",
+      "text": "Fredrik and Elin cannot both be invited."
+    },
+    {
+      "id": "R84",
+      "text": "If Fiona is invited, Moritz must be invited."
+    },
+    {
+      "id": "R85",
+      "text": "You promised your climbing group a good turnout. At least 3 of these people must be invited: Rahul, Sina, Yara, Lucia, Jonas and Uma."
+    },
+    {
+      "id": "R86",
+      "text": "If Bjorn is not invited, Chen must not be invited."
+    },
+    {
+      "id": "R87",
+      "text": "If Rafael is not invited and Kemal is not invited, Xavier must not be invited."
+    },
+    {
+      "id": "R88",
+      "text": "If Sadia is not invited, Imani must not be invited."
+    },
+    {
+      "id": "R89",
+      "text": "If Kemal is not invited, Bjorn must be invited."
+    },
+    {
+      "id": "R90",
+      "text": "If Gonzalo is invited, Camila must not be invited."
+    },
+    {
+      "id": "R91",
+      "text": "If Aisha is invited and Ruth is invited, Gulnara must be invited."
+    },
+    {
+      "id": "R92",
+      "text": "If Theo is not invited and Imani is invited, Rohan must be invited."
+    },
+    {
+      "id": "R93",
+      "text": "If Cosmin is not invited, Aoife must not be invited."
+    },
+    {
+      "id": "R94",
+      "text": "If Cecilia is not invited, Giulia is invited and Sara is not invited, Anaya must not be invited."
+    },
+    {
+      "id": "R95",
+      "text": "If Greta is invited, Benedikt must be invited."
+    },
+    {
+      "id": "R96",
+      "text": "If Kenji is invited, Zeynep must not be invited."
+    },
+    {
+      "id": "R97",
+      "text": "If Zainab is not invited and Hana is not invited, Giulia must not be invited."
+    },
+    {
+      "id": "R98",
+      "text": "If Kamal is not invited and Tamar is invited, Fiona must not be invited."
+    },
+    {
+      "id": "R99",
+      "text": "If Chiara is invited, Adil must be invited."
+    },
+    {
+      "id": "R100",
+      "text": "If Alessia is invited, Beatriz is not invited and Sergei is not invited, Akira must be invited."
+    },
+    {
+      "id": "R101",
+      "text": "If Aoife is invited, Thabo must be invited."
+    },
+    {
+      "id": "R102",
+      "text": "Jonas and Bjorn cannot both be invited."
+    },
+    {
+      "id": "R103",
+      "text": "If Ewa is not invited, Isaac must not be invited."
+    },
+    {
+      "id": "R104",
+      "text": "If Zeynep is not invited, Theo must be invited."
+    },
+    {
+      "id": "R105",
+      "text": "If Aisha is not invited, Alessia is not invited and Alibek is not invited, Nadia must not be invited."
+    },
+    {
+      "id": "R106",
+      "text": "If Jakob is not invited and Mei is invited, Kenji must not be invited."
+    },
+    {
+      "id": "R107",
+      "text": "If Ming is invited, Jamal must be invited."
+    },
+    {
+      "id": "R108",
+      "text": "At least one of Asha and Soren must be invited."
+    },
+    {
+      "id": "R109",
+      "text": "If Aditi is invited, Ingrid must be invited."
+    },
+    {
+      "id": "R110",
+      "text": "If Oskar is not invited, Yara must be invited."
+    },
+    {
+      "id": "R111",
+      "text": "Mira, Samir and Nadia cannot all be invited."
+    },
+    {
+      "id": "R112",
+      "text": "If Anahit is invited, Eamon must be invited."
+    },
+    {
+      "id": "R113",
+      "text": "If Aneesh is not invited and Cosmin is invited, Priya must be invited."
+    },
+    {
+      "id": "R114",
+      "text": "If Gaurav is invited, Jonas must be invited."
+    },
+    {
+      "id": "R115",
+      "text": "Zainab must not be invited."
+    },
+    {
+      "id": "R116",
+      "text": "If Ishaan is invited, Sara must be invited."
+    },
+    {
+      "id": "R117",
+      "text": "If Deepa is invited, Saanvi must be invited."
+    },
+    {
+      "id": "R118",
+      "text": "If Sadia is invited, Alibek must be invited."
+    },
+    {
+      "id": "R119",
+      "text": "If Vera is invited, Joaquin must be invited."
+    },
+    {
+      "id": "R120",
+      "text": "If Mariam is invited and Oskar is invited, Camila must be invited."
+    },
+    {
+      "id": "R121",
+      "text": "If Astrid is not invited and Leon is not invited, Ingrid must be invited."
+    },
+    {
+      "id": "R122",
+      "text": "If Eamon is invited, at least one of Javier and Anaya must be invited."
+    },
+    {
+      "id": "R123",
+      "text": "If Anaya is not invited, Amina must be invited."
+    },
+    {
+      "id": "R124",
+      "text": "If Aditi is not invited, Deepa must be invited."
+    },
+    {
+      "id": "R125",
+      "text": "If Greta is not invited, Leopold must not be invited."
+    },
+    {
+      "id": "R126",
+      "text": "At least one of Camila and Marta must be invited."
+    },
+    {
+      "id": "R127",
+      "text": "If Moritz is not invited, Chen must be invited."
+    },
+    {
+      "id": "R128",
+      "text": "Callum and Astrid cannot both be invited."
+    },
+    {
+      "id": "R129",
+      "text": "Eamon and Alessia cannot both be invited."
+    },
+    {
+      "id": "R130",
+      "text": "If Halima is invited, Callum is not invited and Xavier is invited, Farah must not be invited."
+    },
+    {
+      "id": "R131",
+      "text": "If Hamid is invited, Keanu must be invited."
+    },
+    {
+      "id": "R132",
+      "text": "If Gwen is invited, Tamar must be invited."
+    },
+    {
+      "id": "R133",
+      "text": "If Akira is invited, Cosmin must be invited."
+    },
+    {
+      "id": "R134",
+      "text": "If Soren is invited, Saanvi must not be invited."
+    },
+    {
+      "id": "R135",
+      "text": "If Halima is not invited and Gwen is not invited, Mira must be invited."
+    },
+    {
+      "id": "R136",
+      "text": "If Zoltan is not invited and Elin is invited, Saanvi must not be invited."
+    },
+    {
+      "id": "R137",
+      "text": "If Hana is not invited, Marta is invited and Mariam is not invited, Zanele must not be invited."
+    },
+    {
+      "id": "R138",
+      "text": "If Zanele is not invited and Bao is not invited, Deepa must not be invited."
+    },
+    {
+      "id": "R139",
+      "text": "If Uma is invited, Pedro must not be invited."
+    },
+    {
+      "id": "R140",
+      "text": "If Farah is invited and Luis is invited, Nadia must be invited."
+    },
+    {
+      "id": "R141",
+      "text": "If Selin is not invited, Adebayo must be invited."
+    },
+    {
+      "id": "R142",
+      "text": "If Beatriz is invited and Obi is not invited, Tariq must not be invited."
+    },
+    {
+      "id": "R143",
+      "text": "If Aoife is not invited, Kiran must not be invited."
+    },
+    {
+      "id": "R144",
+      "text": "If Idris is invited, at least one of Gulnara and Aarav must be invited."
+    },
+    {
+      "id": "R145",
+      "text": "If Ewa is invited, Jamal must be invited."
+    },
+    {
+      "id": "R146",
+      "text": "If Adebayo is invited, Kemal must not be invited."
+    },
+    {
+      "id": "R147",
+      "text": "At least one of Freya and Lea must be invited."
+    },
+    {
+      "id": "R148",
+      "text": "If Joaquin is not invited, Camila must be invited."
+    },
+    {
+      "id": "R149",
+      "text": "If Mads is not invited and Yara is invited, Fredrik must be invited."
+    },
+    {
+      "id": "R150",
+      "text": "If Amina is not invited, Lucia must not be invited."
+    },
+    {
+      "id": "R151",
+      "text": "If Zainab is invited, Alessia must not be invited."
+    },
+    {
+      "id": "R152",
+      "text": "If Rahul is invited and Fiona is not invited, Yara must not be invited."
+    },
+    {
+      "id": "R153",
+      "text": "If Isaac is invited, Priya must not be invited."
+    },
+    {
+      "id": "R154",
+      "text": "If Fredrik is invited and Ibrahim is invited, Gulnara must not be invited."
+    },
+    {
+      "id": "R155",
+      "text": "If Bjorn is invited, Luis must be invited."
+    },
+    {
+      "id": "R156",
+      "text": "If Fiona is not invited, Obi is invited and Zeynep is not invited, Leopold must be invited."
+    },
+    {
+      "id": "R157",
+      "text": "If Gonzalo is not invited and Wei is invited, Ewa must be invited."
+    },
+    {
+      "id": "R158",
+      "text": "If Pavel is invited, Emeka must be invited."
+    },
+    {
+      "id": "R159",
+      "text": "No more than 3 of the following people can be invited: Dalia, Ibrahim, Kiran, Aditi and Asha."
+    },
+    {
+      "id": "R160",
+      "text": "If Chiara is invited, at least one of Nadia and Obi must be invited."
+    },
+    {
+      "id": "R161",
+      "text": "If Paolo is not invited, Elin must not be invited."
+    },
+    {
+      "id": "R162",
+      "text": "If Aiko is invited, Wei must be invited."
+    },
+    {
+      "id": "R163",
+      "text": "If Jamal is invited, Callum must be invited."
+    },
+    {
+      "id": "R164",
+      "text": "At least one of Jonas and Ruth must be invited."
+    },
+    {
+      "id": "R165",
+      "text": "If Emeka is invited, Ibrahim must be invited."
+    },
+    {
+      "id": "R166",
+      "text": "If Wanjiru is not invited, Esra must be invited."
+    },
+    {
+      "id": "R167",
+      "text": "If Dalia is invited, Aisha must be invited."
+    },
+    {
+      "id": "R168",
+      "text": "If Rahul is invited, Ishaan must be invited."
+    },
+    {
+      "id": "R169",
+      "text": "If Sergei is invited and Lucia is not invited, Lars must be invited."
+    },
+    {
+      "id": "R170",
+      "text": "If Adebayo is not invited, Obi must not be invited."
+    },
+    {
+      "id": "R171",
+      "text": "If Elin is not invited, Cecilia must be invited."
+    },
+    {
+      "id": "R172",
+      "text": "Esra must not be invited."
+    },
+    {
+      "id": "R173",
+      "text": "If Fiona is invited, Gonzalo must be invited."
+    },
+    {
+      "id": "R174",
+      "text": "If Cosmin is invited, Aiko must be invited."
+    },
+    {
+      "id": "R175",
+      "text": "If Rohan is not invited, Samir must not be invited."
+    },
+    {
+      "id": "R176",
+      "text": "If Alessia is not invited, Zoltan must not be invited."
+    },
+    {
+      "id": "R177",
+      "text": "If Sadia is not invited, Akira is invited and Paolo is not invited, Alibek must not be invited."
+    },
+    {
+      "id": "R178",
+      "text": "If Deepa is invited, Ingrid must not be invited."
+    },
+    {
+      "id": "R179",
+      "text": "If Nikhil is not invited, Isaac must not be invited."
+    },
+    {
+      "id": "R180",
+      "text": "If Paolo is not invited and Aditi is not invited, Astrid must be invited."
+    },
+    {
+      "id": "R181",
+      "text": "If Anika is invited, Lea is invited and Pedro is not invited, Kenji must not be invited."
+    },
+    {
+      "id": "R182",
+      "text": "If Wei is not invited, Olga must be invited."
+    },
+    {
+      "id": "R183",
+      "text": "If Hana is invited, Wei must be invited."
+    },
+    {
+      "id": "R184",
+      "text": "If Elin is not invited and Cecilia is not invited, Mads must not be invited."
+    },
+    {
+      "id": "R185",
+      "text": "If Sadia is not invited and Aarav is not invited, Saanvi must not be invited."
+    },
+    {
+      "id": "R186",
+      "text": "If Bjorn is invited, Pavel is invited and Rahul is not invited, Tamar must not be invited."
+    },
+    {
+      "id": "R187",
+      "text": "If Lucia is invited, Lin must be invited."
+    },
+    {
+      "id": "R188",
+      "text": "If Adebayo is invited and Moritz is not invited, Anika must not be invited."
+    },
+    {
+      "id": "R189",
+      "text": "If Bao is not invited, Yara must not be invited."
+    },
+    {
+      "id": "R190",
+      "text": "At least one of Lena and Imani must be invited."
+    },
+    {
+      "id": "R191",
+      "text": "If Aarav is invited and Sara is invited, at least one of Chen and Gwen must be invited."
+    },
+    {
+      "id": "R192",
+      "text": "If Asha is invited, Dario must be invited."
+    },
+    {
+      "id": "R193",
+      "text": "If Esra is not invited and Lars is invited, Nikhil must be invited."
+    },
+    {
+      "id": "R194",
+      "text": "If Pavel is not invited, Wanjiru must be invited."
+    },
+    {
+      "id": "R195",
+      "text": "If Aditi is invited, Beatriz must be invited."
+    },
+    {
+      "id": "R196",
+      "text": "If Sergei is not invited, Cosmin must not be invited."
+    },
+    {
+      "id": "R197",
+      "text": "Adil and Omar cannot both be invited."
+    },
+    {
+      "id": "R198",
+      "text": "If Ming is not invited, Hana must not be invited."
+    },
+    {
+      "id": "R199",
+      "text": "If Zoltan is not invited, Lena must not be invited."
+    },
+    {
+      "id": "R200",
+      "text": "These are your teammates from the five-a-side league. At least 5 of these people must be invited: Sina, Nikhil, Keanu, Lea, Leopold, Mei and Moritz."
+    },
+    {
+      "id": "R201",
+      "text": "If Anahit is invited, Ming must be invited."
+    },
+    {
+      "id": "R202",
+      "text": "If Sina is invited and Pavel is invited, Beatriz must be invited."
+    },
+    {
+      "id": "R203",
+      "text": "If Kamal is invited, Akira must be invited."
+    },
+    {
+      "id": "R204",
+      "text": "If Zanele is not invited, Adil must not be invited."
+    },
+    {
+      "id": "R205",
+      "text": "If Nikhil is invited, Anaya must not be invited."
+    },
+    {
+      "id": "R206",
+      "text": "At least one of Gonzalo and Giulia must be invited."
+    },
+    {
+      "id": "R207",
+      "text": "If Emeka is invited and Wanjiru is invited, at least one of Samir and Kemal must be invited."
+    },
+    {
+      "id": "R208",
+      "text": "If Olga is invited, Lin must not be invited."
+    },
+    {
+      "id": "R209",
+      "text": "At least one of Mei and Tamar must be invited."
+    },
+    {
+      "id": "R210",
+      "text": "If Keanu is invited, Esra must not be invited."
+    },
+    {
+      "id": "R211",
+      "text": "If Aiko is not invited, Tariq is invited and Rafael is invited, Dario must be invited."
+    },
+    {
+      "id": "R212",
+      "text": "If Elin is invited, Omar must be invited."
+    },
+    {
+      "id": "R213",
+      "text": "If Lena is not invited, Ravi must not be invited."
+    },
+    {
+      "id": "R214",
+      "text": "If Moritz is invited and Rohan is invited, Chen must not be invited."
+    },
+    {
+      "id": "R215",
+      "text": "At most 6 of these people can be invited: Thabo, Ewa, Idris, Pedro, Emeka, Aiko and Kemal."
+    },
+    {
+      "id": "R216",
+      "text": "If Isaac is invited, at least one of Alibek and Jamal must be invited."
+    },
+    {
+      "id": "R217",
+      "text": "If Selin is not invited, Mira must be invited."
+    },
+    {
+      "id": "R218",
+      "text": "At least one of Akira and Ingrid must be invited."
+    },
+    {
+      "id": "R219",
+      "text": "If Kenji is not invited and Mei is invited, Callum must be invited."
+    },
+    {
+      "id": "R220",
+      "text": "If Ruth is invited and Javier is invited, Mads must be invited."
+    },
+    {
+      "id": "R221",
+      "text": "If Theo is invited, Tariq must be invited."
+    },
+    {
+      "id": "R222",
+      "text": "If Noor is not invited, Leon must not be invited."
+    },
+    {
+      "id": "R223",
+      "text": "If Keanu is not invited, Xavier must be invited."
+    },
+    {
+      "id": "R224",
+      "text": "If Cecilia is invited, at least one of Lars and Lin must be invited."
+    },
+    {
+      "id": "R225",
+      "text": "If Zanele is invited, Greta must not be invited."
+    },
+    {
+      "id": "R226",
+      "text": "If Javier is invited, Gonzalo must not be invited."
+    },
+    {
+      "id": "R227",
+      "text": "If Noor is not invited and Bjorn is not invited, Theo must not be invited."
+    },
+    {
+      "id": "R228",
+      "text": "If Wei is invited and Theo is invited, at least one of Priya and Ewa must be invited."
+    },
+    {
+      "id": "R229",
+      "text": "If Jamal is invited, Aiko is invited and Lucia is not invited, Lea must not be invited."
+    },
+    {
+      "id": "R230",
+      "text": "At least one of Benedikt and Vera must be invited."
+    },
+    {
+      "id": "R231",
+      "text": "If Marta is not invited, Idris must not be invited."
+    },
+    {
+      "id": "R232",
+      "text": "If Ravi is invited, Ingrid must be invited."
+    },
+    {
+      "id": "R233",
+      "text": "If Dalia is invited, Deepa must be invited."
+    },
+    {
+      "id": "R234",
+      "text": "If Gonzalo is not invited, Gaurav must not be invited."
+    },
+    {
+      "id": "R235",
+      "text": "If Sina is invited, Javier must not be invited."
+    },
+    {
+      "id": "R236",
+      "text": "If Sara is invited and Rohan is invited, Hamid must be invited."
+    },
+    {
+      "id": "R237",
+      "text": "If Samir is invited, Freya must not be invited."
+    },
+    {
+      "id": "R238",
+      "text": "If Zainab is invited, Chiara must be invited."
+    },
+    {
+      "id": "R239",
+      "text": "If Kiran is invited and Jonas is invited, Luis must be invited."
+    },
+    {
+      "id": "R240",
+      "text": "If Saanvi is not invited, Pavel must be invited."
+    },
+    {
+      "id": "R241",
+      "text": "Xavier and Theo cannot both be invited."
+    },
+    {
+      "id": "R242",
+      "text": "At least one of Rahul and Saanvi must be invited."
+    },
+    {
+      "id": "R243",
+      "text": "If Halima is not invited, Kamal must be invited."
+    },
+    {
+      "id": "R244",
+      "text": "At least one of Amina and Camila must be invited."
+    }
+  ],
+  "rule_families": [],
+  "wishes": [
+    {
+      "id": "W1",
+      "text": "Lose 8 points if Rhea is invited.",
+      "points": 8
+    },
+    {
+      "id": "W2",
+      "text": "If neither Zeynep nor Tamar is invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W3",
+      "text": "Lose 9 points if Priya is not invited and Emeka is invited.",
+      "points": 9
+    },
+    {
+      "id": "W4",
+      "text": "Aditi would love to come. Lose 3 points if Aditi is not invited.",
+      "points": 3
+    },
+    {
+      "id": "W5",
+      "text": "Lose 8 points if Noor is not invited.",
+      "points": 8
+    },
+    {
+      "id": "W6",
+      "text": "If Gulnara is invited, Leopold is not invited and Tariq is not invited, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W7",
+      "text": "If Aditi is invited and Rahul is not invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W8",
+      "text": "You lose 7 points if Ingrid is invited.",
+      "points": 7
+    },
+    {
+      "id": "W9",
+      "text": "Benedikt fell out with you last year. Lose 3 points if Benedikt is invited.",
+      "points": 3
+    },
+    {
+      "id": "W10",
+      "text": "Lose 1 point if Lea is not invited, Kiran is invited and Noor is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W11",
+      "text": "If Vera is invited, Mariam is not invited and Joaquin is invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W12",
+      "text": "Anaya cancelled the last three times. If Anaya is invited, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W13",
+      "text": "Lose 6 points if Joaquin is not invited and Gwen is invited.",
+      "points": 6
+    },
+    {
+      "id": "W14",
+      "text": "If Idris is not invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W15",
+      "text": "Lose 6 points if Hamid is not invited and Uma is invited.",
+      "points": 6
+    },
+    {
+      "id": "W16",
+      "text": "If Wei and Hana are both invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W17",
+      "text": "If Lin is not invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W18",
+      "text": "If Asha is invited and Soren is not invited, you lose 2 points.",
+      "points": 2
+    },
+    {
+      "id": "W19",
+      "text": "You lose 1 point if neither Eamon nor Fiona is invited.",
+      "points": 1
+    },
+    {
+      "id": "W20",
+      "text": "If Ishaan is invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W21",
+      "text": "Obi tends to dominate every conversation. If Obi is invited, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W22",
+      "text": "Adil cancelled the last three times. If Adil is invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W23",
+      "text": "If Benedikt is invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W24",
+      "text": "You lose 7 points if Gaurav and Emeka are both invited.",
+      "points": 7
+    },
+    {
+      "id": "W25",
+      "text": "You lose 7 points if Aneesh and Mira are both invited.",
+      "points": 7
+    },
+    {
+      "id": "W26",
+      "text": "If neither Isaac nor Esra is invited, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W27",
+      "text": "You lose 5 points if Aoife is not invited and Amina is invited.",
+      "points": 5
+    },
+    {
+      "id": "W28",
+      "text": "Sadia would love to come. If Sadia is not invited, you lose 3 points.",
+      "points": 3
+    },
+    {
+      "id": "W29",
+      "text": "You lose 8 points if neither Neha nor Sina is invited.",
+      "points": 8
+    },
+    {
+      "id": "W30",
+      "text": "You lose 4 points if Adebayo is invited.",
+      "points": 4
+    },
+    {
+      "id": "W31",
+      "text": "If Olga is invited, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W32",
+      "text": "Lose 7 points if Dario is not invited and Leon is invited.",
+      "points": 7
+    },
+    {
+      "id": "W33",
+      "text": "Lose 9 points if neither Ming nor Anahit is invited.",
+      "points": 9
+    },
+    {
+      "id": "W34",
+      "text": "You lose 8 points if neither Ruth nor Marta is invited.",
+      "points": 8
+    },
+    {
+      "id": "W35",
+      "text": "Imani fell out with you last year. If Imani is invited, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W36",
+      "text": "Alibek fell out with you last year. Lose 9 points if Alibek is invited.",
+      "points": 9
+    },
+    {
+      "id": "W37",
+      "text": "If Olga is not invited and Callum is invited, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W38",
+      "text": "Priya cancelled the last three times. Lose 9 points if Priya is invited.",
+      "points": 9
+    },
+    {
+      "id": "W39",
+      "text": "Beatriz fell out with you last year. If Beatriz is invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W40",
+      "text": "If Jakob and Giulia are both invited, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W41",
+      "text": "Elin would love to come. Lose 9 points if Elin is not invited.",
+      "points": 9
+    },
+    {
+      "id": "W42",
+      "text": "Lose 1 point if Chiara is invited and Eamon is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W43",
+      "text": "Lose 5 points if neither Hana nor Anahit is invited.",
+      "points": 5
+    },
+    {
+      "id": "W44",
+      "text": "You lose 1 point if Kemal is invited and Keanu is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W45",
+      "text": "You lose 1 point if Pavel and Ibrahim are both invited.",
+      "points": 1
+    },
+    {
+      "id": "W46",
+      "text": "If Selin is invited, Halima is invited and Aarav is not invited, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W47",
+      "text": "Lose 8 points if Mariam is invited.",
+      "points": 8
+    },
+    {
+      "id": "W48",
+      "text": "Lose 6 points if Kiran, Aoife and Idris are all invited.",
+      "points": 6
+    },
+    {
+      "id": "W49",
+      "text": "Lose 3 points if neither Adebayo nor Lea is invited.",
+      "points": 3
+    },
+    {
+      "id": "W50",
+      "text": "You lose 5 points if Sara is invited and Hana is not invited.",
+      "points": 5
+    },
+    {
+      "id": "W51",
+      "text": "If Greta and Benedikt are both invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W52",
+      "text": "You lose 5 points if Isaac is not invited.",
+      "points": 5
+    },
+    {
+      "id": "W53",
+      "text": "If Mira is invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W54",
+      "text": "Anika tends to dominate every conversation. You lose 7 points if Anika is invited.",
+      "points": 7
+    },
+    {
+      "id": "W55",
+      "text": "You lose 1 point if Aoife is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W56",
+      "text": "You lose 1 point if Obi is invited and Freya is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W57",
+      "text": "If Uma is not invited, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W58",
+      "text": "Anika fell out with you last year. Lose 2 points if Anika is invited.",
+      "points": 2
+    },
+    {
+      "id": "W59",
+      "text": "Lose 8 points if Tamar is not invited and Mei is invited.",
+      "points": 8
+    },
+    {
+      "id": "W60",
+      "text": "If Keanu is invited, Dario is not invited and Omar is invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W61",
+      "text": "You lose 9 points if Gaurav is not invited.",
+      "points": 9
+    },
+    {
+      "id": "W62",
+      "text": "You lose 3 points if Isaac is not invited and Kenji is invited.",
+      "points": 3
+    },
+    {
+      "id": "W63",
+      "text": "Lose 2 points if Asha and Dario are both invited.",
+      "points": 2
+    },
+    {
+      "id": "W64",
+      "text": "If Chiara and Dario are both invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W65",
+      "text": "Anahit tends to dominate every conversation. If Anahit is invited, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W66",
+      "text": "If Samir is not invited, Vera is invited and Rohan is not invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W67",
+      "text": "You lose 9 points if Bao and Fiona are both invited.",
+      "points": 9
+    },
+    {
+      "id": "W68",
+      "text": "If Saanvi is not invited and Kamal is invited, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W69",
+      "text": "If Mei is not invited and Callum is invited, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W70",
+      "text": "You lose 2 points if Joaquin is invited, Marta is invited and Camila is not invited.",
+      "points": 2
+    },
+    {
+      "id": "W71",
+      "text": "If Bao is invited and Neha is not invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W72",
+      "text": "Lose 6 points if Pavel is invited and Lars is not invited.",
+      "points": 6
+    },
+    {
+      "id": "W73",
+      "text": "If Jakob is invited and Kemal is not invited, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W74",
+      "text": "Lose 8 points if Astrid is invited and Mansur is not invited.",
+      "points": 8
+    },
+    {
+      "id": "W75",
+      "text": "If Keanu is invited, Hamid is invited and Anaya is not invited, you lose 2 points.",
+      "points": 2
+    },
+    {
+      "id": "W76",
+      "text": "Lose 8 points if Jakob is invited and Paolo is not invited.",
+      "points": 8
+    },
+    {
+      "id": "W77",
+      "text": "Lose 3 points if Fredrik is not invited and Anahit is invited.",
+      "points": 3
+    },
+    {
+      "id": "W78",
+      "text": "You lose 3 points if neither Rhea nor Lea is invited.",
+      "points": 3
+    },
+    {
+      "id": "W79",
+      "text": "You lose 7 points if neither Gulnara nor Aarav is invited.",
+      "points": 7
+    },
+    {
+      "id": "W80",
+      "text": "Lose 1 point if Eamon is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W81",
+      "text": "You haven't seen Fredrik in ages. If Fredrik is not invited, you lose 2 points.",
+      "points": 2
+    },
+    {
+      "id": "W82",
+      "text": "Zoltan would love to come. Lose 1 point if Zoltan is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W83",
+      "text": "Aiko would love to come. You lose 1 point if Aiko is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W84",
+      "text": "You lose 3 points if Oskar is not invited.",
+      "points": 3
+    },
+    {
+      "id": "W85",
+      "text": "If Jonas is invited, Jamal is not invited and Nikhil is invited, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W86",
+      "text": "If Fredrik is invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W87",
+      "text": "If Adil is invited, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W88",
+      "text": "You lose 5 points if Giulia is invited, Gaurav is not invited and Gonzalo is not invited.",
+      "points": 5
+    },
+    {
+      "id": "W89",
+      "text": "Sergei tends to dominate every conversation. Lose 3 points if Sergei is invited.",
+      "points": 3
+    },
+    {
+      "id": "W90",
+      "text": "If Deepa is not invited, Alessia is invited and Priya is not invited, you lose 2 points.",
+      "points": 2
+    },
+    {
+      "id": "W91",
+      "text": "Lose 3 points if Ruth, Anaya and Adil are all invited.",
+      "points": 3
+    },
+    {
+      "id": "W92",
+      "text": "Lose 5 points if Akira is not invited, Lucia is invited and Alibek is not invited.",
+      "points": 5
+    },
+    {
+      "id": "W93",
+      "text": "If neither Ravi nor Lena is invited, you lose 9 points.",
+      "points": 9
+    },
+    {
+      "id": "W94",
+      "text": "Lose 4 points if Dalia is not invited, Nikhil is invited and Xavier is not invited.",
+      "points": 4
+    },
+    {
+      "id": "W95",
+      "text": "Lose 8 points if Ravi, Ingrid and Gaurav are all invited.",
+      "points": 8
+    },
+    {
+      "id": "W96",
+      "text": "Lose 5 points if Marta is not invited and Aisha is invited.",
+      "points": 5
+    },
+    {
+      "id": "W97",
+      "text": "Lose 8 points if Marta is not invited.",
+      "points": 8
+    },
+    {
+      "id": "W98",
+      "text": "If Nadia is not invited, you lose 4 points.",
+      "points": 4
+    },
+    {
+      "id": "W99",
+      "text": "You lose 8 points if none of Aisha, Dalia and Pedro is invited.",
+      "points": 8
+    },
+    {
+      "id": "W100",
+      "text": "You lose 9 points if Farah is invited.",
+      "points": 9
+    },
+    {
+      "id": "W101",
+      "text": "If Aneesh is invited and Zoltan is not invited, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W102",
+      "text": "You lose 9 points if neither Ishaan nor Sara is invited.",
+      "points": 9
+    },
+    {
+      "id": "W103",
+      "text": "You lose 8 points if Rhea is invited.",
+      "points": 8
+    },
+    {
+      "id": "W104",
+      "text": "Lose 4 points if Giulia is invited and Ingrid is not invited.",
+      "points": 4
+    },
+    {
+      "id": "W105",
+      "text": "Astrid cancelled the last three times. You lose 5 points if Astrid is invited.",
+      "points": 5
+    },
+    {
+      "id": "W106",
+      "text": "Lose 6 points if Camila is not invited and Olga is invited.",
+      "points": 6
+    },
+    {
+      "id": "W107",
+      "text": "Lose 5 points if Noor, Akira and Luis are all invited.",
+      "points": 5
+    },
+    {
+      "id": "W108",
+      "text": "If neither Emeka nor Ibrahim is invited, you lose 3 points.",
+      "points": 3
+    },
+    {
+      "id": "W109",
+      "text": "If Mansur is not invited and Beatriz is invited, you lose 5 points.",
+      "points": 5
+    },
+    {
+      "id": "W110",
+      "text": "You lose 6 points if Obi is invited.",
+      "points": 6
+    },
+    {
+      "id": "W111",
+      "text": "You lose 7 points if neither Tariq nor Mansur is invited.",
+      "points": 7
+    },
+    {
+      "id": "W112",
+      "text": "Lose 1 point if neither Oskar nor Zainab is invited.",
+      "points": 1
+    },
+    {
+      "id": "W113",
+      "text": "If Beatriz is not invited and Olga is invited, you lose 7 points.",
+      "points": 7
+    },
+    {
+      "id": "W114",
+      "text": "Chen fell out with you last year. Lose 2 points if Chen is invited.",
+      "points": 2
+    },
+    {
+      "id": "W115",
+      "text": "You lose 5 points if Neha is not invited and Gulnara is invited.",
+      "points": 5
+    },
+    {
+      "id": "W116",
+      "text": "You haven't seen Ruth in ages. You lose 2 points if Ruth is not invited.",
+      "points": 2
+    },
+    {
+      "id": "W117",
+      "text": "You lose 6 points if Adebayo is invited, Greta is not invited and Pedro is invited.",
+      "points": 6
+    },
+    {
+      "id": "W118",
+      "text": "If Sergei is invited, Farah is not invited and Aiko is not invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W119",
+      "text": "You lose 3 points if neither Alessia nor Zoltan is invited.",
+      "points": 3
+    },
+    {
+      "id": "W120",
+      "text": "You haven't seen Cosmin in ages. You lose 1 point if Cosmin is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W121",
+      "text": "Thabo has been looking forward to this. Lose 7 points if Thabo is not invited.",
+      "points": 7
+    },
+    {
+      "id": "W122",
+      "text": "If Wei is not invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W123",
+      "text": "Lose 3 points if Chen is not invited, Mira is invited and Rohan is invited.",
+      "points": 3
+    },
+    {
+      "id": "W124",
+      "text": "You lose 5 points if Bao is not invited, Zanele is not invited and Nadia is invited.",
+      "points": 5
+    },
+    {
+      "id": "W125",
+      "text": "Mads cancelled the last three times. If Mads is invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W126",
+      "text": "Lose 2 points if neither Zanele nor Adil is invited.",
+      "points": 2
+    },
+    {
+      "id": "W127",
+      "text": "Yara fell out with you last year. You lose 7 points if Yara is invited.",
+      "points": 7
+    },
+    {
+      "id": "W128",
+      "text": "You haven't seen Amina in ages. If Amina is not invited, you lose 1 point.",
+      "points": 1
+    },
+    {
+      "id": "W129",
+      "text": "You lose 1 point if Gwen is not invited.",
+      "points": 1
+    },
+    {
+      "id": "W130",
+      "text": "Lose 3 points if Priya is invited.",
+      "points": 3
+    },
+    {
+      "id": "W131",
+      "text": "If neither Omar nor Soren is invited, you lose 8 points.",
+      "points": 8
+    },
+    {
+      "id": "W132",
+      "text": "Lose 2 points if Paolo is invited, Lena is invited and Zanele is not invited.",
+      "points": 2
+    },
+    {
+      "id": "W133",
+      "text": "You lose 7 points if Freya and Oskar are both invited.",
+      "points": 7
+    },
+    {
+      "id": "W134",
+      "text": "Kenji has been looking forward to this. You lose 2 points if Kenji is not invited.",
+      "points": 2
+    },
+    {
+      "id": "W135",
+      "text": "Sadia tends to dominate every conversation. If Sadia is invited, you lose 6 points.",
+      "points": 6
+    },
+    {
+      "id": "W136",
+      "text": "You lose 2 points if Benedikt is invited.",
+      "points": 2
+    },
+    {
+      "id": "W137",
+      "text": "You lose 7 points if neither Ishaan nor Wanjiru is invited.",
+      "points": 7
+    },
+    {
+      "id": "W138",
+      "text": "If Mei is not invited, you lose 2 points.",
+      "points": 2
+    }
+  ],
+  "wish_families": [],
+  "answer_format": {
+    "description": "Submit one JSON object. 'plan' must give true (YES) or false (NO) for every decision id. 'points_lost' is the total points your plan loses. 'justification' is free text. 'proof' is optional: groups of wishes that the cited rules make impossible to meet all together; each group says how many of its wishes must be broken at least (a wish is broken when it is not met). Groups must not share wishes. Proven groups earn proof credit.",
+    "example": {
+      "task_id": "t_e13bbed085",
+      "plan": {
+        "D001": true,
+        "D002": true,
+        "D003": true
+      },
+      "points_lost": 0,
+      "justification": "...",
+      "proof": [
+        {
+          "wishes": [
+            "W1",
+            "W2"
+          ],
+          "rules": [
+            "R1"
+          ],
+          "min_broken": 1
+        }
+      ]
+    }
+  },
+  "scoring": {
+    "quality_points": 90,
+    "claim_points": 10,
+    "proof_points": 0
+  },
+  "counts": {
+    "decisions": 120,
+    "rules": 244,
+    "wishes": 138
+  }
+}

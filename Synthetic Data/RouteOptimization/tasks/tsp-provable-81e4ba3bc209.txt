@@ -1,0 +1,47 @@
+One van leaves the warehouse W, delivers a parcel to every customer (A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, X, Y, Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS, AT, AU, AV and AX) and comes back to W.
+Find the shortest route that obeys every rule.
+The van is 3.2 m tall and carries 11.5 t per axle.
+
+Every road's value is in the attached file tsp-provable-81e4ba3bc209-values.csv (columns from, to, value, in km); each value applies in both directions unless a road note says otherwise. The attached file tsp-provable-81e4ba3bc209-task.json holds the whole task as JSON.
+
+Road notes:
+Driving W → AM is 2.69× as far because of a detour around a market.
+Driving O → AQ is 1.92× as far because of a closed slip road.
+Driving P → AF is 2.39× as far because of a diversion.
+Driving AD → Y is 2.18× as far because of a closed slip road.
+Driving AE → AA is 1.1× as far because of a detour around a market.
+Driving AH → AP is 2.19× as far because of a detour around a market.
+Driving AJ → Z is 2.71× as far because of a detour around a market.
+Driving AK → AB is 2.41× as far because of a diversion.
+Driving AP → V is 1.42× as far because of a closed slip road.
+Driving AQ → AL is 1.9× as far because of a closed slip road.
+
+Rules:
+R1. AK must be delivered before AB.
+R2. The road between B and K is closed.
+R3. The road between AP and K is one-way: it cannot be driven from AP to K.
+R4. Driving from K to L is not allowed; that road is one-way towards K.
+R5. H must be delivered before Z.
+R6. Finish the deliveries with AE.
+R7. Roadworks close the road between R and AN in both directions.
+R8. The road between AG and AI is closed.
+R9. The road between W and AA is closed.
+R10. Roadworks close the road between Y and AH in both directions.
+R11. Priority customers AH and AU must all get their deliveries before anyone else.
+R12. The road between R and AR is closed.
+R13. The road between R and AA is closed.
+R14. Deliver to AJ at some point before Z.
+R15. Roadworks close the road between H and AM in both directions.
+R16. The road between F and AP is closed.
+R17. Deliver to AI at some point before AK.
+R18. Roadworks close the road between C and O in both directions.
+R19. Roadworks close the road between D and AT in both directions.
+R20. A bridge on the road between AA and AD carries at most 10 t per axle.
+R21. Priority customers AH, AP and AU must all get their deliveries before anyone else.
+R22. The road between X and AX is closed.
+R23. The road between Y and H is one-way: it cannot be driven from Y to H.
+
+Each value applies in both directions unless a road note says otherwise.
+The van may pass through any location, including the warehouse, as often as it likes.
+Each customer gets exactly one delivery.
+End your answer with exactly two lines: `Route: W → … → W` and `Total: <number>`.
