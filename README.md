@@ -94,6 +94,8 @@ Run the grader three times and take the median. `Meridian-12-evidence-v2.zip` ho
 **On-Call task.** Install `flask`, `psycopg`, `psycopg_pool` and `redis`. Put one patched `ingest.py` in a folder, then run:
  
     python3 -I harness.py <folder-with-ingest.py> <label>
- 
+
+*Date note (added 25 December 2026): the published result, 33 of 33, was produced on 7 December 2026. The OVF3 patch stops accepting old-style signatures on 21 December 2026, so a run after that date scores 29 of 33.*
+
 **Go gateway.** Extract `coding-tests/coding-test-001/AUTOMATED TESTING/gateway_eval_bundle.tar.gz`. `MANIFEST.txt` lists the Go version, the build command and the SHA-256 hash of each submission; `results/` holds the raw output.
  
